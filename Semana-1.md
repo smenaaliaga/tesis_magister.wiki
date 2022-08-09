@@ -1,6 +1,4 @@
-# Semana 1
-
-Plan de trabajo
+# Plan de trabajo
 
  - Definición del Problema
  - Lectura de documentación de la base MIMIC IV [link](https://doi.org/10.13026/7vcr-e114)
