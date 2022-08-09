@@ -1,1 +1,1 @@
-Welcome to the tesis_magister wiki!
+Bitácora para desarrollo de tesis del magister en Estadística.
