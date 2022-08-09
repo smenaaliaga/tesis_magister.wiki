@@ -13,6 +13,6 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 
 - Análisis de supervivencia para la detección temprana de pacientes que sobrepasan la estancia media 
 
-# Lecturas :
+# Lecturas
 
 - Early combination of albumin with crystalloids administration might be beneficial for the survival of septic patients: a retrospective analysis from MIMIC-IV database. (link)[https://pubmed.ncbi.nlm.nih.gov/33689042/]
