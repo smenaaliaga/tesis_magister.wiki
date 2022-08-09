@@ -216,5 +216,15 @@ El análisis de supervivencia es parte de un enfoque estadístico que tiene como
 
 Los datos se definen como de alta dimensión cuando el número de características o variables excede el número de observaciones, por lo tanto, se vuelve inviable estimar los coeficientes y por ello, no es posible encontrar una solución única (1). Por lo tanto, una regla general en el análisis de supervivencia es que el número de eventos por variables sea menor a 10. Para cualquier conjunto de datos que no cumpla esta condición se considera de alta dimensión. Los riesgos de alta dimensionalidad incluyen el sobre ajuste del modelo y la alta varianza de estos.
 
-(1) James, G., Witten, D., Hastie, T. & Tibrishani, R. _An Introduction to Statistical Learning. (2000)
-![The-Hubble-Sequence](https://user-images.githubusercontent.com/23635399/183536195-a92485f9-570a-455b-936d-c1d5eea0a377.png)
+Para comparar los modelos se utiliza un mapa de calor que muestra el valor medio de C-Index de cada modelo (usando Cross-Validation), comparando diferentes algoritmos y métodos de selección de variables. Los algoritmos se dividen en 3 principales grupos: Modelos Cox con penalización (Ridge, ElasticNet, Lasso), modelos de supervivencia boosted (CoxBoost, GLMBoost, XGBoost-Tree, XGBoost-Linear) y bosques aleatorios de supervivencia (RF-Survival y RF-MaxStat). También se incluye el modelo de riesgos proporcionales Cox como comparativa, pero no es un modelo de Machine Learning.
+
+Los métodos de selección de variables son: Univariante, RF Var Imp, RF Min Depth, RF Max Stat, mRMR, SFS, SFFS.
+
+<img width="702" alt="Captura de Pantalla 2022-08-09 a la(s) 00 12 03" src="https://user-images.githubusercontent.com/23635399/183562638-09c2e484-cb2b-4c83-bca7-49a7cf61f796.png">
+
+En general se observa que no hay un modelo que sea particularmente mejor que el resto, con excepción de los modelos entrenados con el métodos de selección de variables mRMR o los algoritmos XGBoost-Tree con peor rendimiento.
+
+Un algoritmo se considera inestable si un pequeño cambio en el conjunto de entrenamiento provoca un gran cambio en el rendimiento del algoritmo (2). Una medida de estabilidad es la desviación estándar de los resultados de la validación cruzada.
+
+(1) James, G., Witten, D., Hastie, T. & Tibrishani, R. An Introduction to Statistical Learning. (2000)
+(2) Kalousis, A., Prados, J. & Hilario, M. Stability of feature selection algorithms: A study on high-dimensional spaces.
