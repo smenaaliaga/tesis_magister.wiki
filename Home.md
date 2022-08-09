@@ -1,1 +1,18 @@
-Bitácora para desarrollo de tesis del magister en Estadística.
+Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022.
+
+# Definición del problema :
+
+- ¿Cuales pacientes con diagnósticos y condiciones similares sobrepasan el tiempo de estancia media/desviación/quartil en UCI? 
+- Hay pacientes que ingresan al hospital dado un diagnostico y su estancia se prolonga más tiempo esperado respecto a la media de estancia de dichos pacientes.  
+
+# Hipótesis de investigación :
+
+- Dada las condiciones iniciales de un paciente con un diagnostico conocido, detectar si sobrepasará el tiempo medio / 1 desviaciones estándar / el cuarto quartil, de pacientes con diagnósticos similares.
+
+# Titulo de investigación :
+
+- Análisis de supervivencia para la detección temprana de pacientes que sobrepasan la estancia media 
+
+# Lecturas :
+
+- Early combination of albumin with crystalloids administration might be beneficial for the survival of septic patients: a retrospective analysis from MIMIC-IV database. (link)[https://pubmed.ncbi.nlm.nih.gov/33689042/]
