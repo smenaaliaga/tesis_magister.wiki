@@ -7,7 +7,7 @@
 	 - Machine Learning for Survival Analysis. Wang P, Li Y, Reddy C. [link](https://doi.org/10.48550/arXiv.1708.04649)
 	 -  Comparison of machine learning methods for survival analysis of high-dimensional clinical data for dementia prediction. Spooner A. Chen E, Sowmya A et al. [link](https://www.nature.com/articles/s41598-020-77220-w)
 
-## Lectura : Machine Learning for Survival Analysis
+# Lectura : Machine Learning for Survival Analysis
 
 DOI: https://doi.org/10.48550/arXiv.1708.04649
 
@@ -29,73 +29,73 @@ Tanto de los métodos de Machine Learning como estadística tradicional se esper
 
 Machine Learning posee la capacidad de trabajar con datos de alta dimensionalidad mientras que la estadística con baja dimensionalidad.
 
-### Métodos Estadísticos Tradicionales
+## Métodos Estadísticos Tradicionales
 
-#### Modelos No Parametricos
+### Modelos No Parametricos
 
 En 1958 Kaplan y Meier desarrollan la curva Kaplan-Meier también conocida como el estimador Producto Límite, además es el más utilizado en la estimación de la función de supervivencia. Es un método conveniente cuando los sujetos están agrupados en intervalos de tiempo o se cuenta con un gran número de sujetos en estudio. Cabe destacar que, si el tiempo hasta que ocurre un evento de interés sigue una distribución dada, este método es menos eficiente.
 
-#### Modelos Semi Parametricos
+### Modelos Semi Parametricos
 
 Es un modelo híbrido entre los enfoques Parametricos y No Parametricos. Los modelos Semi Parametricos son más consistentes bajo un rango más amplio de condiciones que los modelos parametricos, pero más bajo que los no parametricos. El Modelo Cox (David 1972) es el más utilizado, y tal como los métodos no parametricos, no requiere conocimiento de la distribución del tiempo hasta la ocurrencia del evento de interés, pero, se supone las variables influyen de manera exponencial al resultado. Los modelos Cox poseen variantes y extensiones como: Cox Regularizado, CoxBoost y Cox con Dependencia Temporal.
 
-#### Modelos Parametricos
+### Modelos Parametricos
 
 Los modelos de regresión paramétricos asumen que los tiempos de supervivencia o el logaritmo de los tiempos de supervivencia de cada sujeto sigue una distribución teórica. Estos modelos son más consistentes con la distribución teórica de supervivencia. Las distribuciones comúnmente utilizadas en los modelos de regresión censurados paramétricos son: normal, exponencial, Weibull, logística, log-logística y log-normal. Si sigue alguna de estas distribuciones se conoce como un modelo de regresión lineal. Con ello, se puede estimar los parametros utilizando el Métodos de Máxima Verosimilitud.
 
-### Métodos Machine Learning
+## Métodos Machine Learning
 
 Los avances de Machine Learning poseen la ventaja de modelar relaciones no lineales y poseer muy buneas capacidades generales de predicción. En análisis de supervivencia, el mayor desafío es tratar apropiadamente la censura.
 
-#### Arboles de Supervivencia
+### Arboles de Supervivencia
 
 Los arboles de supervivencia son arboles de clasificación y regresión capaces de trabajar con datos censurados. El enfoque particular se basa en como dividir los nodos de decisión, siendo la principal diferencia entre un árbol de clasificación y supervivencia, en la elección del criterio de división del nodo. El criterio de división se agrupa en dos categorías: (1) minimizar la homogeneidad dentro de los nodos, o (2) maximizar la heterogeneidad entre nodos. El primer enfoque minimiza la función de pérdida utilizando el criterio de homogeneidad dentro del nodo. El segundo enfoque utiliza la prueba estadística log-rank para medidas de heterogeneidad entre nodos
 
-#### Métodos Bayesianos
+### Métodos Bayesianos
 
 El teorema de Bayes es uno de los principios fundamentales de la teoría de probabilidad y estadística matemática. Proporciona un nexo entre la probabilidad a priori y a posteriori. Contamos con dos modelos, Naïve Bayes y redes Bayesianas, ambos proporcionan la probabilidad de un evento de interés como salida y se usan comúnmente para predicción clínica. Estos métodos poseen una excelente interpretabilidad y razonamiento de incertidumbre.
 
-#### Redes Neuronales Artificiales
+### Redes Neuronales Artificiales
 
 Las Redes Neuronales han sido ampliamente utilizado en el análisis de supervivencia. En la literatura se proponen tres métodos principales: (1) predecir el tiempo de supervivencia de un sujeto a partir de las entradas proporcionadas, (2) Extensión de los modelos Cox con Redes Neuronales y (3) tomar el estado de supervivencia de un sujeto y representar la probabilidad de supervivencia como resultado. Estos enfoques poseen una excelente capacidad para manejar la censura en los datos. 
 
-#### Support Vector Machine
+### Support Vector Machine
 
 Se utiliza el método de Regresión Vectorial (SVR) con una función de coste con regularización. Sin embargo, este enfoque posee la desventaja que ignora los datos censurados en el modelo. Además, posee un coste computacional elevado para grandes conjuntos de datos. También se propone la Maquina de Vector de Relevancia (RVM) realizando estimaciones con uso de Bayes agregando la probabilidad.
 
-### Enfoques de Machine Learning Avanzado
+## Enfoques de Machine Learning Avanzado
 
 Entre estos métodos se consideran los Métodos de Ensamble, Aprendizaje Activo, Transferencia de Aprendizaje, Aprendizaje Multitarea.
 
-#### Métodos de Ensamble
+### Métodos de Ensamble
 
 Este enfoque genera un comité de clasificadores y de predicción, tomando una ponderación entre los resultados de predicción entre todos los clasificadores. Entre los métodos: Arboles de Supervivencia de Ensamble, Bosques Aleatorios de Supervivencia Boosting.
 
-#### Aprendizaje Activo
+### Aprendizaje Activo
 
 Se basa en datos que contienen observaciones censuradas, este métodos incorpora opiniones expertas.
 
-### Métricas de Evaluación de Desempeño
+## Métricas de Evaluación de Desempeño
 
-#### C-Index
+### C-Index
 
 Una forma común de evaluar un modelo es considerar el riesgo relativo de que ocurra un evento para diferentes instancias en lugar de los tiempos de supervivencia absolutos para cada instancia, esta evaluación se obtiene calculando la probabilidad o indice de concordancia. Se pueden observar dos ocurrencias, occure el evento o el dato es censurado.
 
-#### Brier Score
+### Brier Score
 
 Nombrado por Glenn W. Brier (1950), desarrollado para predecir la inexactitud de los pronósticos meteorológicos. Su resultado se encuentre en un rango entre 0 y 1. Luego se amplió su uso para problemas con información censurada para evaluar modelos de predicción.
 
-#### Error Absoluto Medio
+### Error Absoluto Medio
 
 Se define como un promedio de las diferencias entre los valores de tiempo pronosticado y los reales.
 
-### Predicción Temprana
+## Predicción Temprana
 
 El enfoque de una Predicción Temprana es tener la capacidad de pronosticar ocurrencia de eventos nuevos basado en información temprana, en este caso un sujeto es monitorizado en un tiempo limitado para luego estimar su tiempo de supervivencia. Para este enfoque se han desarrollado los modelos Naive Bayes y Redes Bayesianas, estimando la probabilidad a posteriori de que ocurra un evento usando distribuciones Weibull, Log-Logística, Log-Normal. Este enfoque posee dos etepas: (1) estimar la función de probabilidad condicional en función de los datos hasta el punto inicial de estudio y (2) extrapolar la probabilidad anterior al evento futuro.
 
-### Preprocesamiento de datos
+## Preprocesamiento de datos
 
-#### Enfoque de datos censurados
+### Enfoque de datos censurados
 
 La incompletitud de los datos generan dificultad para modelar los métodos de Machine Learning. Un dato censurado puede asemejarse a una muestra no etiquetada en clasificacion o a una respuesta desconocida en regresión. Sin embargo, una data censurada contiene información parcial de la respuesta verdadera. Existen dos métodos ingenuos de manejar la data censurada: (1) Borrar los sujetos que poseen data censurada, que funciona muy bien cuando se posee un conjunto de datos lo suficientemente grande y las censuras se distribuyen de manera aleatoria, sin embargo, es un método suboptimo, dado que ignora la información parcial del dato censurado. (2) Tratar a la censura como libre de evento, este método funciona bien para un conjunto con pocos datos censurado, pero sigue siendo suboptimo.
 
@@ -105,16 +105,16 @@ Se proponen dos enfoques más sofisticados:
 
 (2) Para cada sujeto con censura se estima la probabilidad con KM.
 
-#### Calibración
+### Calibración
 
 Se propone el uso de de un inverso regularizado para imputar datos censurados basado en la covarianza, esto captura las correlaciones entre instancias censuradas.
 
-### Eventos complejos
+## Eventos complejos
 
 Esto ocurre cuando se realiza un análisis de supervivencia cuando se tiene más de dos eventos de interés durante todo el periodo de análisis.
 
 
-## MIMIC IV Documentación
+# MIMIC IV Documentación
 
 DOI: [https://doi.org/10.13026/7vcr-e114](https://doi.org/10.13026/7vcr-e114)
 
@@ -124,87 +124,87 @@ El proyecto MIMIC nace de la necesidad de disponibilizar datos confiables, a par
 
 MIMIC-IV se publicó por primera vez, es un versión 0.3, el 13 de agosto de 2020, se ha actualizado en 3 ocasiones, siendo la última versión 2.0 liberada el 12 de junio de 2022, ampliando los elementos disponibles.
 
-### Descripción de los datos
+## Descripción de los datos
 
 MIMIC-IV se agrupa en dos módulos: (1) *hosp* y (2) *icu*, con el objetivo de resaltar su procedencia.
 
-#### (1) *Hosp*
+### (1) *Hosp*
 
 El módulo *hosp* contiene datos derivados del sistema EHR para todo el hospital. En el se registran principalmente datos en la estancia hospitalaria de cada paciente, la demografía de cada paciente, las hospitalizaciones y las transferencias intrahospitalarias. También incluye datos externos al hospital como pruebas de laboratorios, cultivos de microbiología, administración de medicamentos, entre otros. 
 
 Dentro de este módulos estan presente tablas con datos de registros electrónicos dentro del hospital y también tablas descriptivas con el sufijo inicial "d_" seguido del nombre de la tabla cual detalla. A continuación se introduce al contenido de las tablas.
 
-##### admissions
+#### admissions
 
 Proporciona información sobre el ingreso de un paciente en el hospital. Dado que cada estancia es única para un paciente, se le asigna un identificador único *hadm_id*, la tabla *admissions* se puede considerar una tabla descriptiva para cada paciente. La información incluye los tiempos de admisión y alta médica, información demográfica, entre otros.
 
 *Consideración importante*, a veces se registran cuentas de donantes de órganos, sus registros de estancias suelen ser cortas, a veces negativas, y su *deathime* es con frecuencia el mismo que el tiempo de muerte del paciente.
 
-##### patients
+#### patients
 
 Tabla que contiene el datos demográficos como el genero y edad, y la fecha de muerte del paciente.
 
-##### transfers
+#### transfers
 
 Ubicación física dentro del hospital de los pacientes durante su estadía.
 
-##### diagnoses_icd y d_icd_diagnoses
+#### diagnoses_icd y d_icd_diagnoses
 
 Registro de todos los diagnósticos por cual es facturado un paciente dentro de su estadía por cual se facturó, utilizando las ontologías ICD-9 e ICD-10.  Se le asigna un número de prioridad *seq_num* al cada diagnostico, siendo la 1° la más importante.
 
-##### emar y emar_detail
+#### emar y emar_detail
 
 Tabla con el registro de la administración de medicamentos (*emar*) de cada pacientes e información complementaria con información de cada medicamento (*emar_detail*).
 
-##### hpcsevents y d_hcpcs
+#### hpcsevents y d_hcpcs
 
 Eventos ocurridos durante la estancia del hospital de un paciente con su código y detallados en una breve descripción de texto.
 
-##### labevents
+#### labevents
 
 Resultado de todas las mediciones de laboratorio realizadas a un paciente. Estos incluyen mediciones de hematología, gases en sangre, paneles de química y pruebas menos comunes como ensayos genéticos.
 
-##### microbiologyevents
+#### microbiologyevents
 
 Resultado de pruebas de microbiología, procedimientos necesarios para verificar el crecimiento infeccioso y para evaluar qué tratamientos con antibióticos son más efectivos.
 
-##### pharmacy
+#### pharmacy
 
 Formulario, dosificación y otra información para los medicamentos recetados.
 
-##### prescriptions
+#### prescriptions
 
 Tabla de medicamentos recetados al paciente, con su concentración dosis y vía de administración.
 
-##### procedures_icd y d_icd_procedures
+#### procedures_icd y d_icd_procedures
 
 Procedimientos de rutina durante la estancia del paciente y su tabla descriptiva.
 
-##### services
+#### services
 
 Tabla que descrive el servicio por el cual un paciente fue admitido al hospital.
 
-#### (2) *ICU*
+### (2) *ICU*
 
 El modulo ICU contiene información recopilada por los sistemas utilizado en la Unidad de Cuidados Intensivos del hospital. Datos incluyen administración intravenosa, configuración de ventiladores y otros elementos gráficos.
 
-##### chartevents
+#### chartevents
 
 La tabla contiene todos los datos gráficos disponibles para un paciente, siendo este su historial clinico electronica. Los gráficos muestran sus signos vitales y cualquier información relevante: configuración de ventiladores, valores de laboratorio, estado mental, etc. Esta tabla puede contener información duplicada con *labevents* del modulo *Hosp*. 
 
-##### Inputevents
+#### Inputevents
 
 Información documentada sobre infusiones y administraciones intermitentes.
 
-##### outputevents
+#### outputevents
 
 Información sobre los resultados del paciente, incluida la orina, el drenaje, etc.
 
-#### procedureevents
+### procedureevents
 
 Procedimientos documentados durante la estancia en la UCI (por ejemplo, ventilación), aunque no necesariamente realizados dentro de la UCI (por ejemplo, imágenes de rayos X).
 
-##  A comparison of machine learning methods for survival analysis of high-dimensional clinical data for dementia prediction
+#  A comparison of machine learning methods for survival analysis of high-dimensional clinical data for dementia prediction
 
 Web : https://www.nature.com/articles/s41598-020-77220-w
 
