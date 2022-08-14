@@ -1,3 +1,7 @@
+# Hallazgos interesantes
+
+- _Cohorte_ : Es un tipo de investigación observacional y analítica para comparar la frecuencia de aparición de un evento entre dos grupos, de los cuales uno esta expuesto a un factor que en otro no. Los individuos se seleccionan en función de la presencia o ausencia de la exposición del evento [(referencia Wikipedia)](https://es.wikipedia.org/wiki/Estudio_de_cohorte). En epidemiología, el termino **cohorte** se utiliza para referirse a un conjunto de personas que comparten una exposición común y se estudian a través del tiempo.
+
 # Trabajos esperados:
 
 - Revisión de trabajos similares y buscar sus hipótesis, el problema especifico que abordan, y como abordan dicho problemáticas. 
@@ -10,10 +14,18 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 
 # Lecturas : 
 
+## Relacionadas con MIMIC
+
 - A novel nomogram to predict mortality in patients with stroke: a survival analysis based on the MIMIC-III clinical database. [link](https://link.springer.com/article/10.1186/s12911-022-01836-3)
 - Survival analysis of coronary care unit patients from MIMIC IV database. [link](https://www.medrxiv.org/content/10.1101/2022.04.29.22274467v1)
 - Estimated plasma volume status (ePVS) is a predictor for acute myocardial infarction in-hospital mortality: analysis based on MIMIC-III database. [link](https://bmccardiovascdisord.biomedcentral.com/articles/10.1186/s12872-021-02338-2)
 - Association of Acidemia With Short-Term Mortality of Acute Myocardial Infarction: A Retrospective Study Base on MIMIC-III Database. [link](https://journals.sagepub.com/doi/full/10.1177/1076029620950837)
+- Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV. [link](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265758)
+- Developing and verifying a multivariate model to predict the survival probability after coronary artery bypass grafting in patients with coronary atherosclerosis based on the MIMIC-III database. [link](https://doi.org/10.1016/j.hrtlng.2021.11.009)
+- Survival Prediction in Patients with Hypertensive Chronic Kidney Disease in Intensive Care Unit: A Retrospective Analysis Based on the MIMIC-III Database [link](https://www.hindawi.com/journals/jir/2022/3377030/)
+- Mechanical ventilation associated with worse survival in septic patients: a retrospective analysis of MIMIC-III [link](https://pdfs.semanticscholar.org/45f0/2fdceae7e4155081d0755a9b8b78270226b8.pdf)
+- Serum albumin and the short-term mortality in individuals with chronic systolic heart failure in intensive care unit: an analysis of MIMIC. [link](https://assets.researchsquare.com/files/rs-1529514/v1/c24a4322-9e35-4815-acc0-70752be8b3bf.pdf?c=1649708420)
+
 
 # A novel nomogram to predict mortality in patients with stroke: a survival analysis based on the MIMIC-III clinical database.
 
@@ -40,3 +52,25 @@ Se obtuvo que considerando los datos de signos vitales, datos de laboratorios y 
 # Association of Acidemia With Short-Term Mortality of Acute Myocardial Infarction: A Retrospective Study Base on MIMIC-III Database
 
 Los autores también mencionan al Infarto Agudo de Microcardio (IAM) como una de las principales causas de muertes. El objetivo fue detectar una asociación de la acidemia con la mortalidad a corto plazo de los pacientes con IAM. Se seleccionar 972 pacientes con IAM desde la base MIMIC-III. Y se utilizó el análisis de supervivencia Kaplan-Meier para comparar la mortalidad entre grupos, y el modelo de riesgos proporcionales Cox para detectar factores relacionados con la mortalidad. Concluyeron que la acidemia grave se asocia a una mayor mortalidad a los 30 días y una mortalidad a los 90 del resto de pacientes con IAM.
+
+# Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV
+
+Los investigadores esperan encontrar una relación entrar una relación entre los hematocritos (HCT) y la mortalidad del paciente por sepsis. Utilizan los datos de MIMIC-IV, analizando información básica como género, edad, raza, tipos de primera admisión, indicadores de laboratorios, en pacientes con mortalidad a los 30 días. Utilizaron una regresión Cox para analizar la relación entre HCT y la mortalidad a los 30 días en pacientes con sepsis. Analizaron 2057 pacientes y se clasificaron los niveles de HCT en bajo, regular y alto. En conclusión, los niveles bajos de HCT es un factor de riesgo independiente para el aumento de la mortalidad a los 30 días en pacientes con sepsis por lo que puede utilizarse como un predictor significativos.
+
+# Developing and verifying a multivariate model to predict the survival probability after coronary artery bypass grafting in patients with coronary atherosclerosis based on the MIMIC-III database
+
+La aterosclerosis coronaria es una de las principales enfermedades cardiovasculares que afecta a la población mundial. El injerto de derivación de la arteria coronaria se utiliza para mejorar la probabilidad de supervivencia de los pacientes con aterosclerosis coronaria, sin embargo, luego de la intervención la probabilidad sigue estando poco clara.
+
+Los investigadores utilizan la base MIMIC-III con uso de la regresión multivariante Cox para encontrar factores significativos en la supervivencia del paciente luego de la intervención, siendo la edad, estado civil, el índice de masa corporal, la creatina, el recuento de plaquetas, el ancho de distribución de glóbulos rojos, frecuencia cardíaca, tiempo de estancia en UCI y el índice de comorbilidad como factores significativos. El índice C fue utilizado para medir el desempeño del modelo.
+
+# Survival Prediction in Patients with Hypertensive Chronic Kidney Disease in Intensive Care Unit: A Retrospective Analysis Based on the MIMIC-III Database
+
+El objetivo de los investigadores fue predecir, sobre la base de las primeras mediciones (predicción temprana) de laboratorio, medicamentos e información demográfica, el riesgo de muerte con enfermedad renal crónica hipertensiva dentro de los 1 y 3 años posteriores al ingreso a UCI. Se utilizaron los datos MIMIC-III y se utilizó el análisis regresión univariada Cox y el análisis de regresión de Cox para identificar los factores predictivos de pronóstico de los pacientes con enfermedad renal crónica hipertensiva. Se conto con 1762 pacientes con dicha enfermedad y se identificaron algunos signos vitales como factores significativos del modelo. Se obtuvo un AUC de validación al primer año de predicción de 0.775 y al tercero de 0.769.
+
+# Mechanical ventilation associated with worse survival in septic patients: a retrospective analysis of MIMIC-III
+
+Los investigadores estudian la relación del uso de ventilación mecánica en la mortalidad hospitalaria en pacientes sépticos según los criterios de sepsis-3. A partir de la base MIMIC-III, se obtuvieron datos de pacientes con sepsis y que recibieron y no ventilación intensiva (n=5783). Concluyendo que los pacientes con sepsis que recibieron ventilación intensiva tuvieron un mayor ratio de mortalidad hospitalaria, además de una mayor prolongación de la estancia hospitalaria para pacientes sépticos. Para obtener las variables significativas en el aumento de la muerte y estancia hospitalaria se utilizó un análisis univariante con uso de Regresión Logística y análisis de Regresión Cox.
+
+# Serum albumin and the short-term mortality in individuals with chronic systolic heart failure in intensive care unit: an analysis of MIMIC
+
+Los investigadores buscan asociar los niveles reducidos de albúmina, comunes en la insuficiencia cardíaca crónica, en el riesgo de mortalidad de un paciente por insuficiencia cardíaca. 
