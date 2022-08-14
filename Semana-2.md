@@ -1,6 +1,6 @@
 # Hallazgos interesantes
 
-- _Cohorte_ : Es un tipo de investigación observacional y analítica para comparar la frecuencia de aparición de un evento entre dos grupos, de los cuales uno esta expuesto a un factor que en otro no. Los individuos se seleccionan en función de la presencia o ausencia de la exposición del evento [(referencia Wikipedia)](https://es.wikipedia.org/wiki/Estudio_de_cohorte). En epidemiología, el termino **cohorte** se utiliza para referirse a un conjunto de personas que comparten una exposición común y se estudian a través del tiempo.
+- _Cohorte_ : Es un tipo de investigación observacional y analítica para comparar la frecuencia de aparición de un evento entre dos grupos, de los cuales uno esta expuesto a un factor que en otro no. Los individuos se seleccionan en función de la presencia o ausencia de la exposición del evento [(Wikipedia)](https://es.wikipedia.org/wiki/Estudio_de_cohorte). En epidemiología, el termino **cohorte** se utiliza para referirse a un conjunto de personas que comparten una exposición común y se estudian a través del tiempo.
 
 # Trabajos esperados:
 
