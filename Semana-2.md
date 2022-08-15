@@ -6,7 +6,29 @@
 
 # Conclusiones generales
 
+Los papers leídos en general son entre el 2020 y 2022.
+
+Rankig enfermedades:
+
+- Sepsis 1 2 3 4 5 6
+Infecciones sanguíneas y tejido.
+- Fallas cardíacas 1 2 3 4 5
+- Enfermedad renal 1 2
+- Cancer 1 2
+- Cerebrovasculares 1
+
+Las fallas cardiacas son, según los investigadores de los paper leídos, una de las principales causas de muertes a nivel mundial.
+
+En general los estudios relacionados con análisis de supervivencia con métodos estadísticos tradicionales se centran en buscar asociaciones entre variables clínicas y la muerte de pacientes por alguna morbilidad. Principalmente con uso de regresión Cox para para el análisis de factores significativos y comparación entre grupos.
+
+Los análisis de supervivencia usando la base de Machine Learning se utilizan principalmente para ser comparados su rendimiento contra otros modelos, utilizando datos clínicos para aquello. En general
+
 Los estudios que trabajan con la base MIMIC y análisis de supervivencia en general trabajan con subconjunto de pacientes con enfermedades relacionadas al corazón y utilizan métodos de supervivencia de estadística tradicional. Principalmente, según los textos son subconjuntos de datos pequeños y buscan principalmente una relación entre grupos o signos médicos asociados a la mortalidad de los pacientes.
+
+## Propuesta de hipótesis
+
+- Predicción temprana de la supervivencia de pacientes con fallas cardíacas.
+- Realizar una comparativa de los métodos de estadística y machine learning en técnicas de análisis de supervivencia.
 
 # Hallazgos interesantes
 
