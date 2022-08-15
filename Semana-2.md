@@ -19,6 +19,8 @@ Infecciones sanguíneas y tejido.
 
 Las fallas cardiacas son, según los investigadores de los paper leídos, una de las principales causas de muertes a nivel mundial.
 
+Por otro lado, la sepsis es una enfermedad mucho más compleja y su asociación clínica no es obvia, es por ello que al parecer se utiliza más métodos de Machine Learning para el pronostico de su aparición o muerte causada por sepsis.
+
 En general los estudios relacionados con análisis de supervivencia con métodos estadísticos tradicionales se centran en buscar asociaciones entre variables clínicas y la muerte de pacientes por alguna morbilidad. Principalmente con uso de regresión Cox para para el análisis de factores significativos y comparación entre grupos.
 
 Los análisis de supervivencia usando la base de Machine Learning se utilizan principalmente para ser comparados su rendimiento contra otros modelos, utilizando datos clínicos para aquello. En general
