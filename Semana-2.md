@@ -12,11 +12,13 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 
 - _Cohorte_ : Es un tipo de investigación observacional y analítica para comparar la frecuencia de aparición de un evento entre dos grupos, de los cuales uno esta expuesto a un factor que en otro no. Los individuos se seleccionan en función de la presencia o ausencia de la exposición del evento [(Wikipedia)](https://es.wikipedia.org/wiki/Estudio_de_cohorte). En epidemiología, el termino **cohorte** se utiliza para referirse a un conjunto de personas que comparten una exposición común y se estudian a través del tiempo.
 
-- _Nomograma_ : Es un elemento visual y fácil de interpretar para evaluar la variables significativas dentro de un modelo. En la investigación medica se define como la convergencia de la investigación básica y clínica con el objetivo de transferir conocimientos sobre los beneficios y riesgo de las terapias y ayudar a la comunicación de los resultados estadísticos a una audiencia no especializada. [(link paper)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6857916/). 
+- _Nomograma_ : Es un elemento visual y fácil de interpretar para evaluar la variables significativas dentro de un modelo. En la investigación medica se define como la convergencia de la investigación básica y clínica con el objetivo de transferir conocimientos sobre los beneficios y riesgo de las terapias y ayudar a la comunicación de los resultados estadísticos a una audiencia no especializada [(link paper)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6857916/). 
 
 # Lecturas : 
 
 ## Relacionadas con MIMIC
+
+### Métodos de Estadística Tradicional
 
 - A novel nomogram to predict mortality in patients with stroke: a survival analysis based on the MIMIC-III clinical database. [link](https://link.springer.com/article/10.1186/s12911-022-01836-3)
 - Survival analysis of coronary care unit patients from MIMIC IV database. [link](https://www.medrxiv.org/content/10.1101/2022.04.29.22274467v1)
@@ -29,7 +31,16 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 - Serum albumin and the short-term mortality in individuals with chronic systolic heart failure in intensive care unit: an analysis of MIMIC. [link](https://assets.researchsquare.com/files/rs-1529514/v1/c24a4322-9e35-4815-acc0-70752be8b3bf.pdf?c=1649708420)
 - A Novel Nomogram for Predicting Morbidity Risk in Patients with Secondary Malignant Neoplasm of Bone and Bone Marrow: An Analysis Based on the Large MIMIC-III Clinical Database. [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8957308/)
 
+### Métodos de Machine Learning
+
+- Prediction of prognosis in elderly patients with sepsis based on machine learning (random survival forest). [link](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z)
+- Predicting disease-specific survival of colorectal cancer patients using serum and tissue data : a comparison of statistical and machine learning techniques for survival analysis, imputation, and feature selection. [link](https://lutpub.lut.fi/handle/10024/163995)
+- Clinical Applications of Machine Learning in the Survival Prediction and Classification of Sepsis：Coagulation and Heparin Usage Matter. [link](https://www.researchsquare.com/article/rs-1418301/v1)
+- Development and validation of a deep learning model to predict the survival of patients in ICU. [link](https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocac098/6617753?login=false)
+
 ## Sin relación con MIMIC
+
+### Métodos de Machine Learning
 
 - Prediction of sepsis onset in hospital admissions using survival analysis. [link](https://link.springer.com/article/10.1007/s10877-022-00804-6)
 
@@ -91,6 +102,36 @@ Si bien no se pudo acceder al paper en cuestión, según los datos de la página
 
 # A Novel Nomogram for Predicting Morbidity Risk in Patients with Secondary Malignant Neoplasm of Bone and Bone Marrow: An Analysis Based on the Large MIMIC-III Clinical Database
 
-El hueso y la médula ósea son los terceros sitios más frecuentes de desarrollar metástasis y se asocia a bajos niveles de supervivencia. El estudio tiene como objetivo desarrollar un nomograma para predecir el riesgo de morbilidad de los pacientes con metástasis ósea y de médula ósea.
+El hueso y la médula ósea son los terceros sitios más frecuentes de desarrollar metástasis y se asocia a bajos niveles de supervivencia. El estudio tiene como objetivo desarrollar un nomograma para predecir el riesgo de morbilidad de los pacientes con metástasis ósea y de médula ósea. Los datos se obtuvieron de MIMIC-III, se utilizó el método de regresión de Cox univariado y multivariado.
 
-Los datos se obtuvieron de MIMIC-III, se utilizó el método de regresión de Cox univariado y multivariado
+# Prediction of prognosis in elderly patients with sepsis based on machine learning (random survival forest).
+
+Los pacientes ancianos con sepsis tienen muchas morbilidades, y su relación clínica no es obvia. Los investigadores pretenden utilizar las pruebas de laboratorio y las morbilidades de los pacientes ancianos con sepsis de la base MIMIC-IV para construir un modelo de Bosques Aleatorios de Supervivencia y el evaluar el valor predictivo del modelo.
+
+Se construyó un modelo de pronóstico, con 6.503 registros, para predecir el riesgo de mortalidad a los 30 días a través ML, y se demostró ser superior a los sistemas tradicionales. También se clasificaron los factores de riesgo que afectan a los pacientes.
+
+# Predicting disease-specific survival of colorectal cancer patients using serum and tissue data : a comparison of statistical and machine learning techniques for survival analysis, imputation, and feature selection
+
+Al nivel mundial, el cáncer colorrectal es el tercer cáncer más común.  El estudio se trata de una tesis de magister (Ingeniería Industrial), la estudiante realiza un comparación de los modelos de supervivencia de estadística tradicional con Machine Learning para la predicción de supervivencia de pacientes con cáncer colorrectal utilizando datos de suero y tejido.
+
+La autora trata los datos perdidos a través de tres métodos de imputación: eliminación por lista, imputación de la mediana e imputación kNN.
+
+Se identificaron las variables significativas a través de tres técnicas de selección de variables.
+
+El tamaño de muestra se aumentó artificialmente utilizando MICE.
+
+El análisis de supervivencia se lleva a cabo utilizando los modelos de regresión Cox y Bosques Aleatorios de Supervivencia.
+
+Se obtuvo que los modelos de Bosques Aleatorios fueron ligeramente superior a los modelos Cox, comparándolo a través de Índice-C.
+
+# Clinical Applications of Machine Learning in the Survival Prediction and Classification of Sepsis：Coagulation and Heparin Usage Matter
+
+La sepsis es un síndrome potencialmente mortal. Los métodos actuales de evaluación utilizados en la práctica clínica se caracterizan por una ineficacia inadecuada en la predicción de la mortalidad por sepsis. Por lo que se necesita urgente una rápida identificación de los pacientes con alto riesgo de mortalidad.
+
+Se utilizan métodos de Deep Learning para determinar la gravedad de la sepsis, utilizando los datos de MIMIC-III y IV. Se utilizaron Redes Neuronales Convolucionales (CNN) y Ajuste Multivariante Cuadrática de Doble Coeficiente (DCQMFF) para predecir la tasa de supervivencia a los 28 días en base a 35 variables de sangre en pacientes con sepsis. Para los modelos CNN y DCQMFF se obtuvieron una precisión del 0.92 y 0.82, respectivamente.
+
+# Development and validation of a deep learning model to predict the survival of patients in ICU
+
+Los pacientes en la UCI tienen una alta tasa de mortalidad. Los modelos de Deep Learning poseen un buen rendimiento, pero han sido poco validados en análisis de supervivencia comparados con modelos tradicionales. Los investigadores esperan probar los métodos de Regresión Cox, Bosques Aleatorios de Supervivencia y Deep Learning. Se utilizó la base de datos MIMIC-III y otras bases.
+
+Se recolectaron 40 variables y se incluyeron 83.943 pacientes de 3 bases de datos. El modelo de Deep Learning logró predecir con precisión el Índice C respecto a los otros modelos. A los 3 y 10 días indicaron un buen rendimiento. 
