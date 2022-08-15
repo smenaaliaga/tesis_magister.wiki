@@ -1,7 +1,3 @@
-# Hallazgos interesantes
-
-- _Cohorte_ : Es un tipo de investigación observacional y analítica para comparar la frecuencia de aparición de un evento entre dos grupos, de los cuales uno esta expuesto a un factor que en otro no. Los individuos se seleccionan en función de la presencia o ausencia de la exposición del evento [(Wikipedia)](https://es.wikipedia.org/wiki/Estudio_de_cohorte). En epidemiología, el termino **cohorte** se utiliza para referirse a un conjunto de personas que comparten una exposición común y se estudian a través del tiempo.
-
 # Trabajos esperados:
 
 - Revisión de trabajos similares y buscar sus hipótesis, el problema especifico que abordan, y como abordan dicho problemáticas. 
@@ -11,6 +7,12 @@
 # Conclusiones generales
 
 Los estudios que trabajan con la base MIMIC y análisis de supervivencia en general trabajan con subconjunto de pacientes con enfermedades relacionadas al corazón y utilizan métodos de supervivencia de estadística tradicional. Principalmente, según los textos son subconjuntos de datos pequeños y buscan principalmente una relación entre grupos o signos médicos asociados a la mortalidad de los pacientes.
+
+# Hallazgos interesantes
+
+- _Cohorte_ : Es un tipo de investigación observacional y analítica para comparar la frecuencia de aparición de un evento entre dos grupos, de los cuales uno esta expuesto a un factor que en otro no. Los individuos se seleccionan en función de la presencia o ausencia de la exposición del evento [(Wikipedia)](https://es.wikipedia.org/wiki/Estudio_de_cohorte). En epidemiología, el termino **cohorte** se utiliza para referirse a un conjunto de personas que comparten una exposición común y se estudian a través del tiempo.
+
+- _Nomograma_ : Es un elemento visual y fácil de interpretar para evaluar la variables significativas dentro de un modelo. En la investigación medica se define como la convergencia de la investigación básica y clínica con el objetivo de transferir conocimientos sobre los beneficios y riesgo de las terapias y ayudar a la comunicación de los resultados estadísticos a una audiencia no especializada. [(link paper)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6857916/). 
 
 # Lecturas : 
 
@@ -25,7 +27,11 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 - Survival Prediction in Patients with Hypertensive Chronic Kidney Disease in Intensive Care Unit: A Retrospective Analysis Based on the MIMIC-III Database [link](https://www.hindawi.com/journals/jir/2022/3377030/)
 - Mechanical ventilation associated with worse survival in septic patients: a retrospective analysis of MIMIC-III [link](https://pdfs.semanticscholar.org/45f0/2fdceae7e4155081d0755a9b8b78270226b8.pdf)
 - Serum albumin and the short-term mortality in individuals with chronic systolic heart failure in intensive care unit: an analysis of MIMIC. [link](https://assets.researchsquare.com/files/rs-1529514/v1/c24a4322-9e35-4815-acc0-70752be8b3bf.pdf?c=1649708420)
+- A Novel Nomogram for Predicting Morbidity Risk in Patients with Secondary Malignant Neoplasm of Bone and Bone Marrow: An Analysis Based on the Large MIMIC-III Clinical Database. [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8957308/)
 
+## Sin relación con MIMIC
+
+- Prediction of sepsis onset in hospital admissions using survival analysis. [link](https://link.springer.com/article/10.1007/s10877-022-00804-6)
 
 # A novel nomogram to predict mortality in patients with stroke: a survival analysis based on the MIMIC-III clinical database.
 
@@ -73,4 +79,18 @@ Los investigadores estudian la relación del uso de ventilación mecánica en la
 
 # Serum albumin and the short-term mortality in individuals with chronic systolic heart failure in intensive care unit: an analysis of MIMIC
 
-Los investigadores buscan asociar los niveles reducidos de albúmina, comunes en la insuficiencia cardíaca crónica, en el riesgo de mortalidad de un paciente por insuficiencia cardíaca. 
+Los investigadores buscan asociar los niveles reducidos de albúmina, comunes en la insuficiencia cardíaca crónica, en el riesgo de mortalidad de un paciente por insuficiencia cardíaca. El estudio se basa en MIMIC-III con 7.121 pacientes con insuficiencia cardíaca, y se evalua su mortaldiad a corto plazo y el papel de la albúmina en pacientes con insuficiencia.
+
+Se utilizó un modelo aditivo generalizado para determinar la correlación no lineal entre la albúmina y la mortalidad en los días 14, 28 y 90 días en pacientes con insuficiencia cardíaca. Entre los métodos estadísticos utilizados, se usó Chi-Cuadrado, ANOVA y Kruskal-Wallis para determinar la diferencia significativa entre los grupos de muertes hospitalarias (14, 28 y 90 días). También se utilizó Modelos Aditivos Generalizados (GAM) para determinar la relación no lineal entre la albúmina y la mortalidad por todas las causas. Se utilizó la regresión Cox para determinar la relación entre el nivel de albúmina y la mortalidad por insuficiencia cardíaca entre los días 14, 28 y 90.
+
+# Prediction of sepsis onset in hospital admissions using survival analysis
+
+Los autores utilizan en análisis de supervivencia para predecir el inicio de la sepsis en pacientes de UCI, obtuvieron un AUC > 0,85 y se obtuvo un tiempo medio de > 20 hrs antes de inicio de la enfermedad. 
+
+Si bien no se pudo acceder al paper en cuestión, según los datos de la página, se puede inducir que se utilizaron métodos de Deep Learning con modelos de Redes Neuronales Recurrentes y LSTM.
+
+# A Novel Nomogram for Predicting Morbidity Risk in Patients with Secondary Malignant Neoplasm of Bone and Bone Marrow: An Analysis Based on the Large MIMIC-III Clinical Database
+
+El hueso y la médula ósea son los terceros sitios más frecuentes de desarrollar metástasis y se asocia a bajos niveles de supervivencia. El estudio tiene como objetivo desarrollar un nomograma para predecir el riesgo de morbilidad de los pacientes con metástasis ósea y de médula ósea.
+
+Los datos se obtuvieron de MIMIC-III, se utilizó el método de regresión de Cox univariado y multivariado
