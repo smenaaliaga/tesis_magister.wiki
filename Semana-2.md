@@ -27,7 +27,7 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 
 ## Propuesta de hipótesis
 
-- Predicción temprana de la supervivencia de pacientes con fallas cardíacas.
+- Predicción temprana de la supervivencia de pacientes con fallas cardíacas o sepsis.
 - Realizar una comparativa de los métodos de estadística y machine learning en técnicas de análisis de supervivencia.
 
 # Hallazgos interesantes
