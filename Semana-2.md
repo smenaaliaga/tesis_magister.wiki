@@ -36,6 +36,8 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 
 - _Nomograma_ : Es un elemento visual y fácil de interpretar para evaluar la variables significativas dentro de un modelo. En la investigación medica se define como la convergencia de la investigación básica y clínica con el objetivo de transferir conocimientos sobre los beneficios y riesgo de las terapias y ayudar a la comunicación de los resultados estadísticos a una audiencia no especializada [(link paper)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6857916/). 
 
+- APACHE III : (Acute Physiology, Age, Chronic Health Evaluation) Es una métrica clínica utilizada para predecir el riesgo de mortalidad hospitalaria en UCI, la métrica es propuesta por expertos de la salud a un paciente dentro de los primeros 25 horas de ingreso a UCI. [(link)](https://www.sciencedirect.com/science/article/abs/pii/S0012369216528049)
+
 - Desarrollo de métricas interpretable en análisis de supervivencia basado en Machine Learning, con data censurada. [(link paper)](https://doi.org/10.1016/j.jbi.2021.103959)
 
 - SODEN: Implementación (python) de un modelo de análisis de supervivencia usando Redes Neuronales y algoritmos de optimización escalable. [(link paper)](https://www.jmlr.org/papers/volume23/20-900/20-900.pdf) [(link github)](https://github.com/jiaqima/SODEN)
