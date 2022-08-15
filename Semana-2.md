@@ -14,6 +14,10 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 
 - _Nomograma_ : Es un elemento visual y fácil de interpretar para evaluar la variables significativas dentro de un modelo. En la investigación medica se define como la convergencia de la investigación básica y clínica con el objetivo de transferir conocimientos sobre los beneficios y riesgo de las terapias y ayudar a la comunicación de los resultados estadísticos a una audiencia no especializada [(link paper)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6857916/). 
 
+- Desarrollo de métricas interpretable en análisis de supervivencia basado en Machine Learning, con data censurada. [(link paper)](https://doi.org/10.1016/j.jbi.2021.103959)
+
+- SODEN: Implementación (python) de un modelo de análisis de supervivencia usando Redes Neuronales y algoritmos de optimización escalable. [(link paper)](https://www.jmlr.org/papers/volume23/20-900/20-900.pdf) [(link github)](https://github.com/jiaqima/SODEN)
+
 # Lecturas : 
 
 ## Relacionadas con MIMIC
@@ -37,6 +41,8 @@ Los estudios que trabajan con la base MIMIC y análisis de supervivencia en gene
 - Predicting disease-specific survival of colorectal cancer patients using serum and tissue data : a comparison of statistical and machine learning techniques for survival analysis, imputation, and feature selection. [link](https://lutpub.lut.fi/handle/10024/163995)
 - Clinical Applications of Machine Learning in the Survival Prediction and Classification of Sepsis：Coagulation and Heparin Usage Matter. [link](https://www.researchsquare.com/article/rs-1418301/v1)
 - Development and validation of a deep learning model to predict the survival of patients in ICU. [link](https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocac098/6617753?login=false)
+- Developing an Interpretable Machine Learning Model to Predict In-Hospital Mortality in Sepsis Patients: A Retrospective Study of MIMIC-IV. [link](https://www.researchsquare.com/article/rs-1282305/v1)
+- Application of interpretable machine learning for early prediction of prognosis in acute kidney injury. [link](https://doi.org/10.1016/j.csbj.2022.06.003)
 
 ## Sin relación con MIMIC
 
@@ -135,3 +141,19 @@ Se utilizan métodos de Deep Learning para determinar la gravedad de la sepsis, 
 Los pacientes en la UCI tienen una alta tasa de mortalidad. Los modelos de Deep Learning poseen un buen rendimiento, pero han sido poco validados en análisis de supervivencia comparados con modelos tradicionales. Los investigadores esperan probar los métodos de Regresión Cox, Bosques Aleatorios de Supervivencia y Deep Learning. Se utilizó la base de datos MIMIC-III y otras bases.
 
 Se recolectaron 40 variables y se incluyeron 83.943 pacientes de 3 bases de datos. El modelo de Deep Learning logró predecir con precisión el Índice C respecto a los otros modelos. A los 3 y 10 días indicaron un buen rendimiento. 
+
+# Developing an Interpretable Machine Learning Model to Predict In-Hospital Mortality in Sepsis Patients: A Retrospective Study of MIMIC-IV
+
+La estratificación del riesgo es importante para la toma de decisiones sobre el manejo de la sepsis, y en la actualidad las medidas de puntuación tradicionales satisfacen de manera integral este problema. Por lo tanto, los investigadores proponen un modelo de Machine Learning **interpretable** para predecir la mortalidad hospitalaria con pacientes con sepsis.
+
+Se obtienen datos de MIMIC-III, las características clínicas del paciente se obtienen dentro de las primeras 24 horas en UCI, y los datos faltantes se imputan. Se utilizó un modelo Aumentado de Gradiente Extremo (XGBoost) y se comparó con una Regresión Logística.
+
+Se obtuvo una mejor predicción que la RL y la puntuación SAPS-III, para predecir si un paciente tendría una muerte hospitalaria. Además se obtuvo una buena interpretabilidad.
+
+Este estudio no utilidad Análisis de Supervivencia, es un predictor binario si muere o no el paciente dentro de su estancia hospitalaria. 
+
+# Application of interpretable machine learning for early prediction of prognosis in acute kidney injury
+
+El estudio tuvo como objetivo desarrollar un algoritmo de Machine Learning para la predicción temprana de la mortalidad de pacientes UCI con lesión renal aguda. Se utilizó los datos MIMIC-IV y se utilizaron 7 métodos de Machine Learning para su evaluación. Se compararon a partir del AUC.
+
+El estudio considero solo muerte hospitalaria y no su tiempo de supervivencia.
