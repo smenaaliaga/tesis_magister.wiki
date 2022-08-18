@@ -20,10 +20,26 @@ El análisis de riesgos proporcionales de Cox (HPC) es el estándar para el aná
 
 Los investigadores utilizan datos del Registro de Cáncer de los Países Bajos de 36.658 pacientes de mama no metastásico para comparar el rendimiento de la HCP con las técnicas de ML (Random Survival Forests, Survival Support Vector Machines y Extreme Gradient Boosting [XGB]) en la predicción de la supervivencia utilizando el Indice-C.
 
-Los autores demuestran que los modelos clásicos funcionan al menos tan "bien" que los de ML, HPC (Indice C ~ 0.63) y XGB (Indice C ~ 0.73)..
+Los autores demuestran que los modelos clásicos funcionan al menos tan "bien" que los de ML, HPC (Indice C ~ 0.63) y XGB (Indice C ~ 0.73).
 
-El autor utilizó los valores Shapley Additive Explanation (SHAP) para explicar las predicciones de los modelos.
+El autor utilizó los valores **Shapley Additive Explanation** (SHAP) para explicar las predicciones de los modelos.
 
 También concluyen que la diferencias de rendimiento se puede atribuir a la capacidad de XGB para modelar relaciones no lineales e interacciones complejas.
 
 También concluyen que con SHAP es posible obtener conocimiento de los modelos de Machine Learning, lo que permite aumentar la confianza en su adopción.
+
+## Integrating Statistical and Machine-Learning Approach for Meta-Analysis of Bisphenol A-Exposure Datasets Reveals Effects on Mouse Gene Expression within Pathways of Apoptosis and Cell Survival [link](https://www.mdpi.com/1422-0067/22/19/10785)
+
+Los autores intentas encontrar un modelo predictivo basado en Machine Learning en neuro-oncología para predecir la supervivencia a corto plazo de pacientes con glioblastomas (tumor maligno primario del sistema nervioso central). Se utilizó un modelo de Bosques Aleatorios de Supervivencia (RSF), contando con 203 pacientes inscritos, se obtuvo un AUC de 0.769 y una precisión del 0.8, permitiendo la estratificación de pacientes en grupos de bajo y alto riesgo. El modelo obtuvo un Indice-C de 0.61.
+
+Los autores utilizaron técnicas de reducción de características tal como Machine Learning, Indice de Gini, Filtros Rápidos basados en Correlaciones (FCBF) y Ganancias de Informarción (InfoGain). De ello se seleccionaron las 10 principales características, luego se clasificaron los pacientes en supervivencia corta y larga a través de modelos RL, NB, kNN, RF, SVM y perceptrón.
+
+Una segunda estrategia fue utilizar Bosques Aleatorios de Supervivencia (RSF), metodo que adapta los bosques aleatorios a datos censurados por la derecha y análisis de supervivencia. RSF no se basa en suposiciones restrictivas como Regresión Cox y maneja efectos no lineales en interacciones de alta dimensionalidad. El resultado es la supervivencia (tiempo hasta que ocurre el evento), RSF produce una función de riesgo acumulativo (CHF) de cada árbol y se promedia. La mortalidad predicha es la media estimada por el modelo RSF para cada sujeto, y se utiliza para calcular el riesgo de mortalidad estimado de cada paciente.
+
+Se utilizó las pruebas de rangos para comparar las curvas de supervivencia de Kaplan-Meier entre pacientes de grupos de alto y bajo riesgo.
+
+Finalmente, se ajustó una Regresión Cox utilizando la puntuación de riesgo dicotómica (grupo alto y bajo riesgo) del modelo RSD como variable explicativa la edad del paciente y una combinación de ambas.
+
+Se evaluó el modelo con el índice de concorancia.
+
+Utilizaron el paquete en R randomForestRSC para Random Survival Forest [link](https://www.randomforestsrc.org)
