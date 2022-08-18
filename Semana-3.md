@@ -44,3 +44,5 @@ Finalmente, se ajustó una Regresión Cox utilizando la puntuación de riesgo di
 Se evaluó el modelo con el índice de concorancia.
 
 Utilizaron el paquete en R randomForestRSC para Random Survival Forest [link](https://www.randomforestsrc.org)
+
+## Machine Learning vs. Survival Analysis Models: a study on right censored heart failure data [link](https://www.tandfonline.com/doi/abs/10.1080/03610918.2022.2060510)
