@@ -7,7 +7,7 @@
 
 - mlr3proba: un paquete R para el aprendizaje automático en el análisis de supervivencia [link](https://academic.oup.com/bioinformatics/article/37/17/2789/6125361?login=false)
 - SHAP (SHapley Additive exPlanations): Es un enfoque teórico para explicar los resultados de cualquier modelo de Machine Learning, utilizando los valores clásicos de Shapley de teoría de juegos. [link](https://shap.readthedocs.io/en/latest/index.html)
-- Machine Learning in Healthcare Data Analysis: A Survey [link](https://www.iomcworld.org/articles/machine-learning-in-healthcare-data-analysis-a-survey-44184.html)
+- Machine Learning in Healthcare Data Analysis: A Survey [link](https://www.iomcworld.org/articles/machine-learning-in-healthcare-data-analysis-a-survey-44184.html) Lectura para complementar la tesis!
 
 # Propuestas de hipótesis
 
