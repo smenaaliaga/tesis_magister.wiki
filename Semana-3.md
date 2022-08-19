@@ -64,11 +64,11 @@ Autoencoder es una Red Neuronal Artificial No Supervisada, capaz de codificar da
 
 ![Autoencoder](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10044-021-00958-0/MediaObjects/10044_2021_958_Fig2_HTML.png?as=webp)
 
-## Validación
+### Validación
 
 Se utilizó el índice C (índice de Concorancia), cuando más cercanos a uno es mejor el modelo, cuando más cercano a uno, mejor será el modelo.
 
-## Resultados
+### Resultados
 
 Para cada característica, se calcula el porcentaje de cada ocurrencia en el conjunto de datos, el valor p y su coeficiente, para evaluar la hipótesis nula de que el coeficiente es igual a cero (sin efecto).
 
