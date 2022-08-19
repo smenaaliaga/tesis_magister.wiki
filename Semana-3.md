@@ -8,6 +8,7 @@
 - mlr3proba: un paquete R para el aprendizaje automático en el análisis de supervivencia [link](https://academic.oup.com/bioinformatics/article/37/17/2789/6125361?login=false)
 - SHAP (SHapley Additive exPlanations): Es un enfoque teórico para explicar los resultados de cualquier modelo de Machine Learning, utilizando los valores clásicos de Shapley de teoría de juegos. [link](https://shap.readthedocs.io/en/latest/index.html)
 - Machine Learning in Healthcare Data Analysis: A Survey [link](https://www.iomcworld.org/articles/machine-learning-in-healthcare-data-analysis-a-survey-44184.html) Lectura para complementar la tesis!
+- **Autoencoder** : Es un tipo de Red Neuronal Artificial usado en el aprendizaje eficiente. La codificación se valida y refina intentando regenerar la entrada de la codificación. [link](https://en.wikipedia.org/wiki/Autoencoder); [aplicación interés](https://link.springer.com/article/10.1007/s10044-021-00958-0)
 
 # Propuestas de hipótesis
 
@@ -46,3 +47,38 @@ Se evaluó el modelo con el índice de concorancia.
 Utilizaron el paquete en R randomForestRSC para Random Survival Forest [link](https://www.randomforestsrc.org)
 
 ## Machine Learning vs. Survival Analysis Models: a study on right censored heart failure data [link](https://www.tandfonline.com/doi/abs/10.1080/03610918.2022.2060510)
+
+## Coronavirus disease 2019 (COVID-19): survival analysis using deep learning and Cox regression model [link](https://link.springer.com/article/10.1007/s10044-021-00958-0)
+
+Los investigadores desarrollan dos sistemas llamados Cox_COVID_19 u Deep_Cox_COVID_19 basados en la regresión Cox para el análisis de supervivencia para COVID-19 y ayudar a los hospitales a pacientes con mejores posibilidades de supervivencia y predecir síntomas (características) más importantes que afectan la probabilidad de supervivencia.
+
+Cox_COVID_19 se basa en la regresión de Cox y Deep_Cox_COVID_19 en una combinación de red neuronal profunda de autocodificadores y regresión Cox para mejorar la precisión de predicción.
+
+Se demuestra que el uso de autocodificadores sobre los datos para reconstruir las características, antes de aplicar la regresión Cox, mejoras los resultados, al aumentar la concordancia, exactitud y precisión.
+
+Los datos temporales hasta el evento enfrentan varios desafíos en la investigación, como la censura, las correlaciones de síntomas (características), alta dimensionalidad, dependencias temporales y la dificultad para adquirir suficientes datos de eventos en un periodo de tiempo razonables.
+
+### Red Neuronal Profunda para Autocodificar
+
+Autoencoder es una Red Neuronal Artificial No Supervisada, capaz de codificar datos de manera eficiente y luego modelar y reconstruir los datos a partir de la representación codificada, eliminando ruido de los datos que pueden afectar el rendimiento del modelo de predicción.
+
+![Autoencoder](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10044-021-00958-0/MediaObjects/10044_2021_958_Fig2_HTML.png?as=webp)
+
+## Validación
+
+Se utilizó el índice C (índice de Concorancia), cuando más cercanos a uno es mejor el modelo, cuando más cercano a uno, mejor será el modelo.
+
+## Resultados
+
+Para cada característica, se calcula el porcentaje de cada ocurrencia en el conjunto de datos, el valor p y su coeficiente, para evaluar la hipótesis nula de que el coeficiente es igual a cero (sin efecto).
+
+Los investigadores utilizan una tabla donde separan las variables en **demográficas**, **síntomas comunes** del COVID-19 y **otros síntomas**.
+
+Se puede observar de la figura que los pacientes 6 y 8 se pronostica una supervivencia cercana a 1 durante todo el periodo de estudio, sin embargo, el paciente 5 se observa una probabilidad de supervivencia que disminuye rápidamente hasta llegar a menos de 0.1 al día 65 aproximadamente.
+
+![Curva de Supervivencia](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10044-021-00958-0/MediaObjects/10044_2021_958_Fig5_HTML.png?as=webp)
+
+## Deep Learning-Based Survival Analysis for High-Dimensional Survival Data [link](https://www.mdpi.com/2227-7390/9/11/1244)
+
+Los investigadores desarrollaron un modelo redes neuronales para predecir supervivencia basado en Cox (DDNSurvmodel), construida a partir de Keras y TensorFlow. Se evaluó con conjunto de datos de datos grandes de alta dimensionalidad, y se comparó con tres modelos populares de supervivencia de Machine Learning (Bosques Aleatorios de Supervivencia, Cox Lasso y Ridge), para ello se utiliza el Indice-C.
+
