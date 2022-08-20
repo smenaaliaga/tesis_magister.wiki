@@ -96,8 +96,14 @@ Los resultados se presentan a continuación. Comparan los resultados obtenidos p
 
 También toman en consideración 3 pacientes tipos (A, B y C) todas mujeres de 50 años, tienen un tumor pancreatico, y no han recibido quimioterapia. Sin embargo, cada paciente tiene diferencia en el tipo de tumor, dado ello, los autores han graficado la curva de supervivencia de Cox y RSF ára caso, obteniendo. 
 
+![curvas_sup](https://i.ibb.co/S5fCBRs/Captura-de-Pantalla-2022-08-20-a-la-s-11-22-55.png)
+
 ### Conclusiones
 
 En comparación al modelo Cox, el rendimiento de los modelos de Supervivencia ML no ha sido significantemente mejor. 
 
-## 
+## Deep Cox Mixtures for Survival Regression [link](https://proceedings.mlr.press/v149/nagpal21a)
+
+Los autores han desarrollado un nuevo enfoque sobre el análisis de regresión de supervivencia basado en mix de aprendizaje de modelos de regresión Cox. Proponiendo una aproximación a algoritmos de Maximización de Expectativas.
+
+En este paper se utilizan datos clínicos para estimar el riesgo de un paciente a un evento T de interés, especificamente desarrolla la curva condicional de supervivencia 
