@@ -82,3 +82,14 @@ Se puede observar de la figura que los pacientes 6 y 8 se pronostica una supervi
 
 Los investigadores desarrollaron un modelo redes neuronales para predecir supervivencia basado en Cox (DDNSurvmodel), construida a partir de Keras y TensorFlow. Se evaluó con conjunto de datos de datos grandes de alta dimensionalidad, y se comparó con tres modelos populares de supervivencia de Machine Learning (Bosques Aleatorios de Supervivencia, Cox Lasso y Ridge), para ello se utiliza el Indice-C.
 
+## Comparison of survival prediction models for pancreatic cancer: Cox model versus machine learning models [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299568/)
+
+Los autores desarrollan el pronóstico del adenocarcinoma ductal de páncreas no metastásico con modelos Regresión Cox y modelos ML de Bosques Aleatorios de Supervivencia (RSF) y máquina de vectores de soporte (SVM) y evalúan los rendimientos de cada uno con el índice C y AUC de 1, 2 y 3 años. 
+
+En estudios de cohortes prospectivos, el análisis de supervivencia ha sido útil para investigar los factores de pronósticos asociados con el tiempo de supervivencia y para predecir procesos de enfermedad.
+
+Una ventaja de los métodos ML sobre los modelos clásicos de regresión Cox es su capacidad para modelar asociaciones complicadas entre el tiempo de supervivencia y los factores de riesgo, lo que conduce una mejor predicción.
+
+Los resultados se presentan a continuación.
+
+![resultados2](https://i.ibb.co/L66FRHF/imagen-2022-08-19-202328709.png)
