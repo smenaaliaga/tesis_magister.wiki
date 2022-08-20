@@ -106,4 +106,8 @@ En comparación al modelo Cox, el rendimiento de los modelos de Supervivencia ML
 
 Los autores han desarrollado un nuevo enfoque sobre el análisis de regresión de supervivencia basado en mix de aprendizaje de modelos de regresión Cox. Proponiendo una aproximación a algoritmos de Maximización de Expectativas.
 
-En este paper se utilizan datos clínicos para estimar el riesgo de un paciente a un evento T de interés, especificamente desarrolla la curva condicional de supervivencia 
+En este paper se utilizan datos clínicos para estimar el riesgo de un paciente a un evento T de interés, especificamente desarrolla la curva condicional de supervivencia $ P(T>t / X) $.
+
+En este paper, se proponen las "Deep Cox Mixtures" para el análisis de supervivencia, cual generaliza los supuestos de riegos proporcionales a través de modelos mixtos.
+
+El desarrollo esta implementado en **TensorFlow** y en su [github](https://github.com/chiragnagpal/deep_cox_mixtures).
