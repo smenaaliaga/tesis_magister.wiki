@@ -90,6 +90,14 @@ En estudios de cohortes prospectivos, el análisis de supervivencia ha sido úti
 
 Una ventaja de los métodos ML sobre los modelos clásicos de regresión Cox es su capacidad para modelar asociaciones complicadas entre el tiempo de supervivencia y los factores de riesgo, lo que conduce una mejor predicción.
 
-Los resultados se presentan a continuación.
+Los resultados se presentan a continuación. Comparan los resultados obtenidos por la índice-C y el AUC de 1, 2 y 3 años.
 
 ![resultados2](https://i.ibb.co/L66FRHF/imagen-2022-08-19-202328709.png)
+
+También toman en consideración 3 pacientes tipos (A, B y C) todas mujeres de 50 años, tienen un tumor pancreatico, y no han recibido quimioterapia. Sin embargo, cada paciente tiene diferencia en el tipo de tumor, dado ello, los autores han graficado la curva de supervivencia de Cox y RSF ára caso, obteniendo. 
+
+### Conclusiones
+
+En comparación al modelo Cox, el rendimiento de los modelos de Supervivencia ML no ha sido significantemente mejor. 
+
+## 
