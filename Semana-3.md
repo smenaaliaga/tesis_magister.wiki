@@ -111,3 +111,13 @@ En este paper se utilizan datos clínicos para estimar el riesgo de un paciente 
 En este paper, se proponen las "Deep Cox Mixtures" para el análisis de supervivencia, cual generaliza los supuestos de riegos proporcionales a través de modelos mixtos.
 
 El desarrollo esta implementado en **TensorFlow** y en su [github](https://github.com/chiragnagpal/deep_cox_mixtures).
+
+## Deep learning for survival and competing risk modelling [link](https://www.tandfonline.com/doi/abs/10.1080/01605682.2020.1838960)
+
+El articulo presenta una nueva técnica de ML para el análisis de supervivencia utilizando el modelado de riesgo de crédito. 
+
+## Introduction to Survival Analysis in Practice [link](https://www.mdpi.com/2504-4990/1/3/58)
+
+El modelado de datos temporales hasta la ocurrencia de un evento es un tema importante, existiendo un campo completa de estudio denominado análisis de supervivencia.
+
+Estan las formulaciones de cada modelo estadístico tradicional y sus implementaciones en R.
