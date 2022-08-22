@@ -14,6 +14,8 @@
 
 - Comparar modelos de supervivencia tradicionales como Regresión Cox con modelos de supervivencia de Machine Learning
 - ¿Cuándo tiempo de supervivencia se estima para un paciente después del diagnostico inicial de sepsis?
+- ¿Qué pacientes tiene más probabilidades de supervivencia después del diagnostico inicial de sepsis?
+- El objetivo es construir un modelo predictivo de la supervivencia del paciente luego  de ser diagnosticado inicialmente con sepsis.
 
 # Lecturas
 
