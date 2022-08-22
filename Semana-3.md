@@ -13,6 +13,7 @@
 # Propuestas de hipótesis
 
 - Comparar modelos de supervivencia tradicionales como Regresión Cox con modelos de supervivencia de Machine Learning
+- ¿Cuándo tiempo de supervivencia se estima para un paciente después del diagnostico inicial de sepsis?
 
 # Lecturas
 
@@ -124,4 +125,8 @@ Estan las formulaciones de cada modelo estadístico tradicional y sus implementa
 
 ## Early Prediction of Diabetes Complications from Electronic Health Records: A Multi-Task Survival Analysis Approach
 
-La diabetes mellitus tipo 2 (DM2) es una enfermedad crónica que suele dar lugar a múltiples complicaciones. La predicción temprana de individuos en riesgo de complicaciones después de ser diagnosticados con DM2 tiene un valor clínico significativo. Proponen un nuevo método de análisis de supervivencia basado en datos 
+La diabetes mellitus tipo 2 (DM2) es una enfermedad crónica que suele dar lugar a múltiples complicaciones. La predicción temprana de individuos en riesgo de complicaciones después de ser diagnosticados con DM2 tiene un valor clínico significativo. Proponen un nuevo método de análisis de supervivencia basado en datos.
+
+La reciente abundancia de registros electrónicos (EHR, por sus siglas en inglés) ha brindado la oportunidad sin precedentes para aplicar análisis predictivo para la gestión de enfermedades.
+
+Los autores desean contestar ¿Cuándo se desarrollará un paciente con complicaciones después del diagnostico inicial de DM2?
