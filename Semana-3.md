@@ -121,3 +121,7 @@ El articulo presenta una nueva técnica de ML para el análisis de supervivencia
 El modelado de datos temporales hasta la ocurrencia de un evento es un tema importante, existiendo un campo completa de estudio denominado análisis de supervivencia.
 
 Estan las formulaciones de cada modelo estadístico tradicional y sus implementaciones en R.
+
+## Early Prediction of Diabetes Complications from Electronic Health Records: A Multi-Task Survival Analysis Approach
+
+La diabetes mellitus tipo 2 (DM2) es una enfermedad crónica que suele dar lugar a múltiples complicaciones. La predicción temprana de individuos en riesgo de complicaciones después de ser diagnosticados con DM2 tiene un valor clínico significativo. Proponen un nuevo método de análisis de supervivencia basado en datos 
