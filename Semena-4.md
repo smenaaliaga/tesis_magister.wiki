@@ -21,3 +21,29 @@ Toda la data utilizada fue obtenida de la base MIMIC-IV (v1.0), perteneciente a 
 ### Población de Estudio y Extracción de Datos
 
 Se utilizó PgAdmin4 para correr SQL y extraer la data de la base de datos MIMIC-IV. Los pacientes son identificados por el **código ICD-9** y son extraídos por la base. De la base se extrajo variables como **edad, genero, tipo de admisión, comorbilidades, parametros de laboratorios, puntuación de gravedad, tiempo de entrada y salida del hospital, tiempo de entrada y salida de UCI y fecha de muerte.**
+
+Los parámetros de laboratorio incluyen hematocritos, albúmina, lactato, bilirrubina, hemoglobina, distribución de glóbulos rojos, plaquetas, creatina sérica, potasio, etc. Todos los datos de laboratorios son extraídos de la data generada los primero 24 horas luego de que el paciente entra a la UCI (es decir, el valor línea base). 
+
+### Población de Pacientes
+
+Pacientes adultos (edad >= 18 años) admitidos a la UCI, quienes tenían su índice de hematocritos y ID antes luego de las 24 horas de admisión a UCI. Criterios de Sepsis: El estudio se centra en pacientes diagnosticados con sepsis en la base de datos y cumple con la definición sepsis-3.
+
+### Análisis Estadístico
+
+Utilizaron Stata 16. Las característica de los pacientes son divididos en tres grupos de HCT: nivel bajo, regular y alto. Se utilizó la mediana para representar variables continuas y categóricas representadas como números. Se utilizaron los test No Paramétricos Wilcoxon y Kruskal-Wallis para comparar las diferencias entre grupos de variables continuas. Para variables categóricas se utilizó el test Exacto de Fisher. Se utilizó la regresión Cox multivariable de riesgos proporcionales para determinar la independencia de los efectos de los tres grupos en la mortalidad a 30 días. Compararon los ratios de supervivencia utilizando el Test Log-Rank y se presentarlos los resultados con las curvas de Kaplan-Meier.
+
+## Resultados 
+
+Se obtuvieron un total de 2057 pacientes con sepsis en MIMIC-IV de aquellos pacientes con los resultados de niveles de hematocritos dentro de los 24 horas de admisión. El resumen de los datos se obtienen de la siguiente imagen.
+
+![imgdata](https://i.ibb.co/BKkQXxZ/imagen-2022-08-25-000348314.png)
+
+### Hematocritos y la predicción de sepsis
+
+Se realizó un análisis de supervivencia para explorar el impacto del nivel de HCT en la mortalidad a los 30 días. Los pacientes con niveles bajos de HCT tienen peores tasas de supervivencia. La bilirrubina, distribución de glóbulos rojos, lactato, la CrS, PAS, el PADPMAP, la puntuación SAPSII, la hipertensión, la insuficiencia cardíaca y la ventilación mecánica son todos estadísticamente significantes (p<0.05). Se evaluó la muerte diaria a través de la regresión Cox para los diferentes grupos de HCT para la mortalidad de 30 días, aumenta el riesgo de mortalidad con niveles bajos de HCT.
+
+### Kaplan-Meier
+
+Se diagramó la curva de supervivencia de Kaplan-Meier de acuerdo a la categorías de HCT para la supervivencia de los pacientes con sepsis a los 30 días.
+
+![kmdata](https://i.ibb.co/R3cNzYL/imagen-2022-08-25-001316084.png)
