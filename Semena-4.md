@@ -47,3 +47,9 @@ Se realizó un análisis de supervivencia para explorar el impacto del nivel de 
 Se diagramó la curva de supervivencia de Kaplan-Meier de acuerdo a la categorías de HCT para la supervivencia de los pacientes con sepsis a los 30 días.
 
 ![kmdata](https://i.ibb.co/R3cNzYL/imagen-2022-08-25-001316084.png)
+
+## Discusión
+
+Recientemente, la sepsis sigue siendo la principal causa de muerte provocada por la infección en las UCI, a pesar de los avances considerables en la exploración de la sepsis, incluidos los antibióticos de amplio espectro, el tratamiento de apoyo e incluso la medicina y la monitorización de precisión [10](https://www.nature.com/articles/s41581-019-0199-3).
+
+Es esencial poder predecir y evaluar tempranamente los factores pronósticos de la sepsis. La infección es una de las razones cruciales para la aparición y el desarrollo de la sepsis [13](https://link.springer.com/article/10.1007/s10753-019-01124-9).
