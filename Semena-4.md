@@ -84,4 +84,13 @@ Nuestros resultados indicaron que nuestro modelo mostró una previsibilidad más
 
 # Early Prediction of Sepsis in the ICU Using Machine Learning: A Systematic Review [link](https://www.frontiersin.org/articles/10.3389/fmed.2021.607952/full)
 
- 
+Los autores realizan una revisión de la literatura que se emplea en la detección de sepsis en pacientes en UCI con uso de Machine Learning desde Embase, Google Scholar, PubMed/Medline, Scopus y Web of Science. De los 974 artículos identificados, 22 y 21 cumplieron los criterios. 
+
+La sepsis es una disfunción orgánica potencialmente mortal desencadenada por la respuesta desregulada del huésped a la infección [1](https://doi.org/10.1001/jama.2016.0287). Se asocia con una mortalidad y morbilidad alarmantemente altas, y sobrecarga masivamente los sistemas de atención médica en todo el mundo [2](https://pubmed.ncbi.nlm.nih.gov/31954465) [3](https://pubmed.ncbi.nlm.nih.gov/23361625) [4](https://doi.org/10.1001/jama.2014.2637). 
+
+Además de los enfoques convencionales, el descubrimiento de biomarcadores basados en datos ha ganado impulso en las últimas décadas y promete superar los obstáculos existentes. El objetivo de este enfoque es extraer y explotar datos de salud con enfoques computacionales cuantitativos, como el aprendizaje automático. Una cantidad cada vez mayor de datos, incluidos datos de laboratorio, vitales, genéticos, moleculares, así como datos clínicos e historial de salud, está disponible en forma digital y en alta resolución para individuos en riesgo y para pacientes que sufren de sepsis [5](https://pubmed.ncbi.nlm.nih.gov/27219127).
+
+
+
+# Prediction of sepsis onset in hospital admissions using survival analysis [link](https://pubmed.ncbi.nlm.nih.gov/35076834/)
+
