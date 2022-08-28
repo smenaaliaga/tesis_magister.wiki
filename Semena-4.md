@@ -55,6 +55,8 @@ Recientemente, la sepsis sigue siendo la principal causa de muerte provocada por
 Es esencial poder predecir y evaluar tempranamente los factores pronósticos de la sepsis. La infección es una de las razones cruciales para la aparición y el desarrollo de la sepsis [13](https://link.springer.com/article/10.1007/s10753-019-01124-9).
 
 
+
+
 # Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study [link](https://www.tcmjmed.com/preprintarticle.asp?id=315865)
 
 La sepsis es una de las principales causas de muerte en todo el mundo.  Los sistemas de puntuación complicados requieren tiempo para tener datos para predecir la supervivencia a corto plazo.  Este estudio retrospectivo revisó los registros médicos de pacientes adultos ingresados en las unidades de cuidados intensivos quirúrgicos entre enero de 2009 y diciembre de 2011 en el Hospital Universitario Nacional de Taiwán. Para este estudio, se inscribieron 739 pacientes. Se registraron las variables demográficas y clínicas de los pacientes diagnosticados de sepsis. Se utilizó un modelo de riesgo proporcional de Cox para analizar los datos de supervivencia y determinar factores de riesgo significativos para desarrollar un modelo de predicción. Este modelo se utilizó para crear un nomograma para predecir la tasa de supervivencia de los pacientes con sepsis hasta los 3 meses.
@@ -79,6 +81,7 @@ Nuestros resultados indicaron que nuestro modelo mostró una previsibilidad más
 
 
 
-# Sepsis prediction, early detection, and identification using clinical text for machine learning: a systematic review
 
-El paper 
+# Early Prediction of Sepsis in the ICU Using Machine Learning: A Systematic Review [link](https://www.frontiersin.org/articles/10.3389/fmed.2021.607952/full)
+
+ 
