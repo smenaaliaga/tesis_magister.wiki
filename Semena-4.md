@@ -92,5 +92,42 @@ Además de los enfoques convencionales, el descubrimiento de biomarcadores basad
 
 
 
-# Prediction of sepsis onset in hospital admissions using survival analysis [link](https://pubmed.ncbi.nlm.nih.gov/35076834/)
+
+# Prediction of prognosis in elderly patients with sepsis based on machine learning (random survival forest) [link](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z)
+
+Se utilizó los resultados de las pruebas de laboratorio y las comorbilidades de pacientes ancianos con sepsis de la base MIMIC IV para construir un modelo de bosque de supervivencia aleatoria (RSF) y evaluar el valor predictivo del modelo para estos pacientes a partir de Indice C.
+
+## Introducción
+
+A pesar de la creciente conciencia de la sepsis, los métodos de diagnóstico avanzados, los antibióticos de amplio espectro y los cuidados intensivos, la sepsis sigue siendo un importante problema de salud pública en todo el mundo [[1](https://doi.org/10.1001%2Fjama.2016.0288)]. Se estima que en todo el mundo, alrededor de 30 millones de pacientes se ven afectados por sepsis cada año, de los cuales alrededor de 5 millones de pacientes mueren [[2](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR2)], lo que representa aproximadamente el 20% de las muertes mundiales [[3](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR3)]. 
+
+El modelo RSF no necesita asumir que la variable para la influencia de la función de riesgo es lineal, además de esto, también puede clasificar la importancia de las variables, para detectar variables con mayor importancia y reducir la dimensión de las variables [[14](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR14), [15](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR15)].
+
+La evaluación secuencial de la insuficiencia orgánica (SOFA), la puntuación fisiológica aguda simplificada II (SAPSII) y la puntuación de fisiología aguda III (APSIII) [[19](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR19), [20](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR20)] contienen la evaluación de múltiples indicadores de laboratorio, que a menudo se utilizan para predecir el pronóstico de las enfermedades, pero aún tienen ciertas limitaciones.
+
+Las investigaciones han demostrado que la identificación y evaluación tempranas de la sepsis son clave para mejorar la supervivencia en pacientes mayores con sepsis [[24](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR24), [25](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z#ref-CR25)].
+
+## Método
+
+Un total de 11.897 pacientes fueron diagnosticados con sepsis en la base de datos, incluidos 6.567 pacientes de 65 años o más. Los criterios de exclusión fueron los siguientes: pacientes que fallecieron a las 24 h de ingresar a la unidad de cuidados intensivos (UCI). Finalmente, se seleccionaron un total de 6.503 pacientes para el estudio.
+
+Los resultados del primer examen de laboratorio después del ingreso en la UCI incluyeron datos sobre lo siguiente: glóbulos blancos (WBC), glóbulos rojos (RBC), hemoglobina, hematocrito, ancho de distribución de glóbulos rojos (RDW), hemoglobina corpuscular media (MCH), concentración media de hemoglobina corpuscular (MCHC), volumen corpuscular medio (MCV), recuento de plaquetas (PLT), tiempo de protrombina (PT), tiempo parcial de tromboplastina (PTT), INR PT, lactato, CO total calculado2Paco2, pH, PaO2, alanina aminotransferasa (ALT), aspartato aminotransferasa (AST), albúmina, fosfatasa alcalina (AP), bilirrubina total, nitrógeno ureico, creatinina, glucosa, brecha aniónica (AG), exceso de base, calcio total, cloruro, magnesio, bicarbonato, fosfato, potasio, sodio, gravedad específica, producción de orina. Los signos vitales incluyeron datos sobre lo siguiente: frecuencia cardíaca media, presión arterial sistólica media, presión arterial diastólica media, presión arterial media, frecuencia respiratoria media, temperatura media y SpO media.
+
+### Análisis Estadístico
+
+En este estudio, no se incluyeron indicadores con un grado faltante superior al 20%, y los datos faltantes restantes se completaron mediante imputación múltiple. Las variables categóricas se describieron por valores de frecuencia y porcentaje, y las diferencias entre cohortes se determinaron mediante la prueba de chi cuadrado o la prueba exacta de Fisher.
+
+En este estudio, el análisis de datos se realizó utilizando el software R 4.0.3 y Python 3.7; los paquetes utilizados incluyen randomForestSRC, survival, survivalROC, matplotlib y scikit-learn.
+
+## Resultados
+
+La mediana de edad de la cohorte de entrenamiento fue de 77,00 (70,00, 83,00), y la mediana de edad de la cohorte de validación fue de 76,00 (70,00, 83,00). Los pacientes masculinos representaron el 49,9% en la cohorte de entrenamiento y el 49,4% en la cohorte de validación. La mediana de peso de los pacientes en la cohorte de entrenamiento fue de 75,00 (63,30, 89,88), y la de la cohorte de validación fue de 73,30 (61,90, 88,60). Entre las comorbilidades, la enfermedad renal representó la mayor proporción, que fue del 30,5% en la cohorte de entrenamiento y del 30,0% en la cohorte de validación.
+
+![table](https://i.ibb.co/9s6BXfD/Captura-de-Pantalla-2022-08-28-a-la-s-19-16-01.png)
+
+### Validación de Modelo
+
+Los índices C de los cuatro modelos (SOFA, SAPSII, APSIII y RSF) en la cohorte de validación fueron los siguientes: 0,551, 0,654, 0,669 y 0,731, respectivamente. La curva de calibración describió la calibración del modelo RSF, es decir, la concordancia entre la probabilidad predicha y la supervivencia observada a 30 días.
+
+![valid](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12873-022-00582-z/MediaObjects/12873_2022_582_Fig3_HTML.png?as=webp)
 
