@@ -53,3 +53,32 @@ Se diagramó la curva de supervivencia de Kaplan-Meier de acuerdo a la categorí
 Recientemente, la sepsis sigue siendo la principal causa de muerte provocada por la infección en las UCI, a pesar de los avances considerables en la exploración de la sepsis, incluidos los antibióticos de amplio espectro, el tratamiento de apoyo e incluso la medicina y la monitorización de precisión [10](https://www.nature.com/articles/s41581-019-0199-3).
 
 Es esencial poder predecir y evaluar tempranamente los factores pronósticos de la sepsis. La infección es una de las razones cruciales para la aparición y el desarrollo de la sepsis [13](https://link.springer.com/article/10.1007/s10753-019-01124-9).
+
+
+# Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study [link](https://www.tcmjmed.com/preprintarticle.asp?id=315865)
+
+La sepsis es una de las principales causas de muerte en todo el mundo.  Los sistemas de puntuación complicados requieren tiempo para tener datos para predecir la supervivencia a corto plazo.  Este estudio retrospectivo revisó los registros médicos de pacientes adultos ingresados en las unidades de cuidados intensivos quirúrgicos entre enero de 2009 y diciembre de 2011 en el Hospital Universitario Nacional de Taiwán. Para este estudio, se inscribieron 739 pacientes. Se registraron las variables demográficas y clínicas de los pacientes diagnosticados de sepsis. Se utilizó un modelo de riesgo proporcional de Cox para analizar los datos de supervivencia y determinar factores de riesgo significativos para desarrollar un modelo de predicción. Este modelo se utilizó para crear un nomograma para predecir la tasa de supervivencia de los pacientes con sepsis hasta los 3 meses.
+
+## Análisis Estadístico, modelo de predicción y nomograma 
+
+Los datos originales se expresaron como número y porcentaje (n [%]), media ± desviación estándar y mediana (rango intercuartílico) debido a las diferentes formas de datos continuos recopilados. Comparamos las variables demográficas y clínicas de los pacientes con sepsis utilizando la prueba t de Student, la prueba U de Mann-Whitney, la prueba de Chi cuadrado y la prueba exacta de Fisher. Se utilizó un modelo de riesgo proporcional de Cox para determinar los factores de riesgo de mortalidad. En comparación con diferentes modelos, nuestro modelo final mostró una capacidad predictiva superior, como lo indican el índice de concordancia de Harrell más alto (índice C) y el criterio de información de Akaike (AIC) más pequeño. Además, se utilizó el área de supervivencia bajo la curva de características operativas del receptor (ROC) para determinar la capacidad predictiva de nuestro modelo comparándola con las puntuaciones APACHE II y SOFA al inicio de la sepsis, 24h y 48h utilizando los índices. Finalmente, incorporamos nuestro modelo de predicción en un nomograma, y pudimos evaluar fácilmente la supervivencia de los pacientes con sepsis utilizando el nomograma.
+
+## Característica de los pacientes 
+
+El número de pacientes críticos ingresados en UCI quirúrgica fue de 16.439, de los cuales 950 pacientes cumplieron los criterios diagnósticos de sepsis. En 188 pacientes, el inicio de la sepsis no estaba disponible; por lo tanto, en este estudio se incluyeron 739 pacientes, se excluyeron 23 pacientes con SOFA <2 y se analizaron sus datos. El número de pacientes masculinos (68,2%) fue el doble que el de pacientes femeninos (31,8%), y la edad media fue de 64,8 años
+
+## Análisis del modelo de supervivencia
+
+Un análisis univariado reveló que la edad, los antecedentes de demencia, gcS, lactato, creatinina y plaquetas al inicio de la sepsis fueron los principales factores de riesgo, y establecimos el modelo de predicción utilizando estos factores. Empleamos el índice C y el AIC para evaluar cada modelo. Al inicio de la sepsis, nuestro modelo mostró una predicción más favorable que APACHE II y SOFA al inicio de la sepsis (índice C: 0,65 vs. 0,54 y 0,59). Las puntuaciones APACHE II y SOFA mostraron una predicción más favorable a las 48h que al inicio de la sepsis y a las 24h. Al inicio de la sepsis, nuestro modelo mostró una capacidad predictiva de la tasa de supervivencia más temprana y favorable que los indicadores individuales, como las puntuaciones APACHE II y SOFA (48 h), en el ROC, y se caracterizó el poder predictivo y la sensibilidad más favorables.
+
+![nomograma](https://www.tcmjmed.com/articles/0/0/0/images/TzuChiMedJ_0_0_0_0_315865_f3.jpg)
+
+## Discusión
+
+Nuestros resultados indicaron que nuestro modelo mostró una previsibilidad más favorable que las puntuaciones APACHE II y SOFA. Las capacidades de predicción superiores de las puntuaciones APACHE II y SOFA se observaron a las 48 h, pero estuvieron cerca de la previsibilidad de nuestro modelo al inicio de la sepsis. Nuestro modelo predijo la supervivencia 48 h antes que las puntuaciones APACHE II y SOFA. Usando nuestro modelo, desarrollamos un nomograma para ayudar a los intensivistas a predecir la tasa de supervivencia a diferentes intervalos de hasta 3 meses.
+
+
+
+# Sepsis prediction, early detection, and identification using clinical text for machine learning: a systematic review
+
+El paper 
