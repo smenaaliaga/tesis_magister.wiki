@@ -1,6 +1,9 @@
 # Plan de Trabajo
 
 - ¿Cuáles son los artículos más relevantes que se centrará este trabajo?
+
+Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV [[link](https://pubmed.ncbi.nlm.nih.gov/35324947/)] [[resumen](https://github.com/smenaaliaga/tesis_magister/wiki/Semena-4#association-between-hematocrit-and-the-30-day-mortality-of-patients-with-sepsis-a-retrospective-analysis-based-on-the-large-scale-clinical-database-mimic-iv-link)]
+
 - ¿Cuáles son los datos a usar para este trabajo? ¿En los artículos relevantes, qué datos utiliza?
 - ¿A qué se refiero con predicción temprana? ¿Cuál es la idea de predicción temprana?
 
