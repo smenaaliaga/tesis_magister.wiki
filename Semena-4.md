@@ -138,3 +138,8 @@ Los índices C de los cuatro modelos (SOFA, SAPSII, APSIII y RSF) en la cohorte 
 La sepsis es una respuesta altamente letal del huésped inmunomediada desregulada a la infección. La sepsis representa una carga significativa para la atención médica en términos de resultados de pacientes y costos financieros, ya que representa más del 50% de las muertes hospitalarias [[1](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR1)] y el costo promedio para las organizaciones pagadoras, por hospitalización relacionada con la sepsis es de $ 18,0[2](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR2)3 cuando está presente al ingreso y $ 51,022 cuando se desarrolla en el hospital [[2](https://doi.org/10.1097%2FCCM.0000000000003342)].
 
 La sepsis se definió oficialmente por primera vez en 1991 como la aparición de dos o más criterios de síndrome de respuesta inflamatoria sistémica (SIRS), además de una infección conocida o sospechada.
+
+## Análisis estadístico
+
+El análisis estadístico para este estudio fue como se describió anteriormente, excepto que el modelo de bosque de supervivencia aleatorio se omitió en favor de un modelo de supervivencia de aprendizaje profundo (DeepSurv) [[18](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR18)].
+
