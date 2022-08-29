@@ -131,3 +131,10 @@ Los índices C de los cuatro modelos (SOFA, SAPSII, APSIII y RSF) en la cohorte 
 
 ![valid](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12873-022-00582-z/MediaObjects/12873_2022_582_Fig3_HTML.png?as=webp)
 
+
+
+# Prediction of sepsis onset in hospital admissions using survival analysis
+
+La sepsis es una respuesta altamente letal del huésped inmunomediada desregulada a la infección. La sepsis representa una carga significativa para la atención médica en términos de resultados de pacientes y costos financieros, ya que representa más del 50% de las muertes hospitalarias [[1](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR1)] y el costo promedio para las organizaciones pagadoras, por hospitalización relacionada con la sepsis es de $ 18,0[2](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR2)3 cuando está presente al ingreso y $ 51,022 cuando se desarrolla en el hospital [[2](https://doi.org/10.1097%2FCCM.0000000000003342)].
+
+La sepsis se definió oficialmente por primera vez en 1991 como la aparición de dos o más criterios de síndrome de respuesta inflamatoria sistémica (SIRS), además de una infección conocida o sospechada.
