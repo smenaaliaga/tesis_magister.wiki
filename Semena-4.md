@@ -2,9 +2,46 @@
 
 ### ¿Cuáles son los artículos más relevantes que se centrará este trabajo?
 
+- Prediction of prognosis in elderly patients with sepsis based on machine learning (random survival forest) [[link](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z)] [[resumen]()]
+
 - Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV [[link](https://pubmed.ncbi.nlm.nih.gov/35324947/)] [[resumen](https://github.com/smenaaliaga/tesis_magister/wiki/Semena-4#association-between-hematocrit-and-the-30-day-mortality-of-patients-with-sepsis-a-retrospective-analysis-based-on-the-large-scale-clinical-database-mimic-iv-link)]
 
 ### ¿Cuáles son los datos a usar para este trabajo? ¿En los artículos relevantes, qué datos utiliza?
+
+- Edad
+- Genero
+- MICU
+- MICU/SICU
+- SICU
+- Ventilación Mecánica
+
+Comorbilidades: Describe la existencia de más de una enfermedad o condición dentro de su cuerpo al mismo tiempo. [[diagnoses_icd](https://mimic.mit.edu/docs/iv/modules/hosp/diagnoses_icd/)]
+- Hiptertensión
+- COPD
+- Diabetes
+- Fallas respiratorias
+- CHF
+
+Signos Vitales [[labevents](https://mimic.mit.edu/docs/iv/modules/hosp/labevents/)] [[chartevents](https://mimic.mit.edu/docs/iv/modules/icu/chartevents/)]
+- SBP (mmHg)
+- DBP (mmHg)
+- Heart rate (bmp)
+- MAP (mmHg)
+
+Parámetros de Laboratorio
+- Albúmina (g/dl)
+- Células Blancas (109/L)
+- Hematocritos (%)
+- Plaquetas (109/L)
+- Bilirubina (mg/dL)
+- Hemoglobinas (g/dL)
+- RDW (%)
+- Scr (mg/dl)
+- Lactato (mmol/L)
+- Sodio (mEq/L)
+- Potasio (mEq/L)
+
+
 ### ¿A qué se refiero con predicción temprana? ¿Cuál es la idea de predicción temprana?
 
 # Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV [link](https://pubmed.ncbi.nlm.nih.gov/35324947/)
