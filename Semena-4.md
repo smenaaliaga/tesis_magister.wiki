@@ -87,6 +87,9 @@ Signos Vitales
 
 ### ¿A qué se refiero con predicción temprana? ¿Cuál es la idea de predicción temprana?
 
+
+- La mayoría de los estudios evaluaron el pronóstico en función de las puntuaciones SOFA en las primeras 24 horas después del ingreso en la UCI. [[fuente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646326/)]
+
 # Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV [link](https://pubmed.ncbi.nlm.nih.gov/35324947/)
 
 Los investigadores esperan encontrar una relación entrar una relación entre los hematocritos (HCT) y la mortalidad del paciente por sepsis. Utilizan los datos de MIMIC-IV, analizando información básica como género, edad, raza, tipos de primera admisión, indicadores de laboratorios, en pacientes con mortalidad a los 30 días. Utilizaron una regresión Cox para analizar la relación entre HCT y la mortalidad a los 30 días en pacientes con sepsis. Analizaron 2057 pacientes y se clasificaron los niveles de HCT en bajo, regular y alto. En conclusión, los niveles bajos de HCT es un factor de riesgo independiente para el aumento de la mortalidad a los 30 días en pacientes con sepsis por lo que puede utilizarse como un predictor significativos. A través de la regresión Cox demostraron que los pacientes con nivel normal HCT, la mortalidad a 30 días aumento en un 58.9%.
@@ -250,3 +253,16 @@ Comparan sus resultados con los sistemas de puntuación de Evaluación Secuencia
 La definición más reciente de sepsis define el síndrome como una “disfunción orgánica potencialmente mortal debido a una respuesta desregulada del huésped a la infección” [[1](https://pubmed.ncbi.nlm.nih.gov/26903335/)].
 
 Se han definido diferentes y complejos sistemas de puntuación para la evaluación al lado de la cama, lo que permite la detección temprana del deterioro del paciente [2,19,20].  Actualmente se utilizan varios puntajes, como: Evaluación de fisiología aguda y salud crónica (APACHE II) [21], puntaje de fisiología aguda simplificado (SAPS II) [22], evaluación de falla orgánica secuencial (SOFA) [23] y SOFA rápido (qSOFA ) [2], que han sido validados para evaluar la gravedad de la enfermedad a partir de la combinación ponderada de medidas clínicas y de laboratorio.
+
+
+# Evaluation of SOFA-based models for predicting mortality in the ICU: A systematic review
+
+El desarrollo de la puntuación SOFA (Sepsis-related Organ Failure Assessment) fue un intento de describir objetiva y cuantitativamente el grado de disfunción orgánica a lo largo del tiempo y evaluar la morbilidad en pacientes sépticos en la unidad de cuidados intensivos (UCI) [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646326/#B1)]. Más tarde, cuando se dio cuenta de que podía aplicarse igualmente bien en pacientes no sépticos, se tomó el acrónimo 'SOFA' para referirse a Sequential Organ Failure Assessment [[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646326/#B2)]. El esquema de puntuación SOFA asigna diariamente de 1 a 4 puntos a cada uno de los siguientes seis sistemas de órganos dependiendo del nivel de disfunción: respiratorio, circulatorio, renal, hematología, hepático y sistema nervioso central. Desde su introducción, la puntuación SOFA también se ha utilizado para predecir la mortalidad, aunque no se desarrolló para este propósito.
+
+La mayoría de los estudios evaluaron el pronóstico en función de las puntuaciones SOFA en las primeras 24 horas después del ingreso en la UCI. 
+
+Se informó de una discriminación de buena a excelente entre sobrevivientes y no sobrevivientes, que no difirió notablemente de la de los modelos tradicionales como APACHE II o SAPS II. Este rendimiento relativamente bueno de SOFA es notable, dado que SOFA se basa en menos parámetros fisiológicos y que no incluye información sobre el motivo de admisión o comorbilidad. 
+
+Nos gustaría destacar que los modelos SAPS y APACHE se desarrollaron para predecir la mortalidad hospitalaria, por lo tanto, al comparar los modelos basados en SOFA con esta familia de modelos basados en el ingreso, es más apropiado utilizar la mortalidad hospitalaria en lugar de la mortalidad en la UCI como resultado.
+
+
