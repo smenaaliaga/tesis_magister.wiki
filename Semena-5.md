@@ -1,0 +1,2 @@
+- ¿Cuál es el problema de predicción que permite resolver los modelos de supervivencia basado en ML?
+- Revisar los códigos de implementación.
