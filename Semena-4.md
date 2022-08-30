@@ -16,11 +16,11 @@
 - Ventilación Mecánica
 
 Comorbilidades: Describe la existencia de más de una enfermedad o condición dentro de su cuerpo al mismo tiempo. [[diagnoses_icd](https://mimic.mit.edu/docs/iv/modules/hosp/diagnoses_icd/)]
-- Hiptertensión
-- COPD
-- Diabetes
-- Fallas respiratorias
-- CHF
+- Hiptertensión (%)
+- COPD (%)
+- Diabetes (%)
+- Fallas respiratorias (%)
+- CHF (%)
 
 Signos Vitales [[labevents](https://mimic.mit.edu/docs/iv/modules/hosp/labevents/)] [[chartevents](https://mimic.mit.edu/docs/iv/modules/icu/chartevents/)]
 - SBP (mmHg)
