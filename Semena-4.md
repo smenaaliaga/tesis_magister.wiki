@@ -90,6 +90,8 @@ Signos Vitales
 
 - La mayoría de los estudios evaluaron el pronóstico en función de las puntuaciones SOFA en las primeras 24 horas después del ingreso en la UCI. [[fuente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646326/)]
 
+-Otros estudios sugieren que los mejores resultados se SOFA se obtienen durantes las primeras 48 horas en la UCI. [[fuente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7175770/)] [[fuente 2](https://pubmed.ncbi.nlm.nih.gov/35233357/)]
+
 # Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV [link](https://pubmed.ncbi.nlm.nih.gov/35324947/)
 
 Los investigadores esperan encontrar una relación entrar una relación entre los hematocritos (HCT) y la mortalidad del paciente por sepsis. Utilizan los datos de MIMIC-IV, analizando información básica como género, edad, raza, tipos de primera admisión, indicadores de laboratorios, en pacientes con mortalidad a los 30 días. Utilizaron una regresión Cox para analizar la relación entre HCT y la mortalidad a los 30 días en pacientes con sepsis. Analizaron 2057 pacientes y se clasificaron los niveles de HCT en bajo, regular y alto. En conclusión, los niveles bajos de HCT es un factor de riesgo independiente para el aumento de la mortalidad a los 30 días en pacientes con sepsis por lo que puede utilizarse como un predictor significativos. A través de la regresión Cox demostraron que los pacientes con nivel normal HCT, la mortalidad a 30 días aumento en un 58.9%.
