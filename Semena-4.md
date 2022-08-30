@@ -42,6 +42,49 @@ Parámetros de Laboratorio
 - Potasio (mEq/L)
 
 
+Parámetro de Laboratorio
+- Glóbulos Blancos (WBC)
+- Glóbulos rojos (RBC)
+- Hemoglobina
+- Hematocrito
+- Ancho de distribución de glóbulos rojos (RDW) 
+- Hemoglobina corpuscular media (MCH)
+- Concentración media de hemoglobina corpuscular (MCHC)
+- Volumen corpuscular medio (MCV)
+- Recuento de plaquetas (PLT)
+- Tiempo de protrombina (PT)
+- Tiempo parcial de tromboplastina (PTT)
+- INR PT
+- Lactato
+- CO total calculado2Paco2
+- pH, PaO2
+- Alanina aminotransferasa (ALT)
+- Aspartato aminotransferasa (AST)
+- Albúmina, fosfatasa alcalina (AP)
+- Bilirrubina total
+- Nitrógeno ureico
+- Creatinina
+- Glucosa
+- Brecha aniónica (AG)
+- Exceso de base
+- Calcio total
+- Cloruro
+- Magnesio
+- Micarbonato
+- Fosfato
+- Fotasio, sodio, gravedad específica, producción de orina.
+
+Signos Vitales
+- Frecuencia cardíaca media
+- Presión arterial sistólica media
+- Presión arterial diastólica media
+- Presión arterial media
+- Frecuencia respiratoria media
+- Temperatura media 
+- SpO media.
+
+
+
 ### ¿A qué se refiero con predicción temprana? ¿Cuál es la idea de predicción temprana?
 
 # Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV [link](https://pubmed.ncbi.nlm.nih.gov/35324947/)
