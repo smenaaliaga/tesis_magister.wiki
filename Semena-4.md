@@ -165,13 +165,6 @@ Nuestros resultados indicaron que nuestro modelo mostró una previsibilidad más
 
 
 
-# Early Prediction of Sepsis in the ICU Using Machine Learning: A Systematic Review [link](https://www.frontiersin.org/articles/10.3389/fmed.2021.607952/full)
-
-Los autores realizan una revisión de la literatura que se emplea en la detección de sepsis en pacientes en UCI con uso de Machine Learning desde Embase, Google Scholar, PubMed/Medline, Scopus y Web of Science. De los 974 artículos identificados, 22 y 21 cumplieron los criterios. 
-
-La sepsis es una disfunción orgánica potencialmente mortal desencadenada por la respuesta desregulada del huésped a la infección [1](https://doi.org/10.1001/jama.2016.0287). Se asocia con una mortalidad y morbilidad alarmantemente altas, y sobrecarga masivamente los sistemas de atención médica en todo el mundo [2](https://pubmed.ncbi.nlm.nih.gov/31954465) [3](https://pubmed.ncbi.nlm.nih.gov/23361625) [4](https://doi.org/10.1001/jama.2014.2637). 
-
-Además de los enfoques convencionales, el descubrimiento de biomarcadores basados en datos ha ganado impulso en las últimas décadas y promete superar los obstáculos existentes. El objetivo de este enfoque es extraer y explotar datos de salud con enfoques computacionales cuantitativos, como el aprendizaje automático. Una cantidad cada vez mayor de datos, incluidos datos de laboratorio, vitales, genéticos, moleculares, así como datos clínicos e historial de salud, está disponible en forma digital y en alta resolución para individuos en riesgo y para pacientes que sufren de sepsis [5](https://pubmed.ncbi.nlm.nih.gov/27219127).
 
 
 
@@ -226,3 +219,34 @@ La sepsis se definió oficialmente por primera vez en 1991 como la aparición de
 
 El análisis estadístico para este estudio fue como se describió anteriormente, excepto que el modelo de bosque de supervivencia aleatorio se omitió en favor de un modelo de supervivencia de aprendizaje profundo (DeepSurv) [[18](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR18)].
 
+
+
+
+
+
+
+
+# Early Prediction of Sepsis in the ICU Using Machine Learning: A Systematic Review [link](https://www.frontiersin.org/articles/10.3389/fmed.2021.607952/full)
+
+Los autores realizan una revisión de la literatura que se emplea en la detección de sepsis en pacientes en UCI con uso de Machine Learning desde Embase, Google Scholar, PubMed/Medline, Scopus y Web of Science. De los 974 artículos identificados, 22 y 21 cumplieron los criterios. 
+
+La sepsis es una disfunción orgánica potencialmente mortal desencadenada por la respuesta desregulada del huésped a la infección [1](https://doi.org/10.1001/jama.2016.0287). Se asocia con una mortalidad y morbilidad alarmantemente altas, y sobrecarga masivamente los sistemas de atención médica en todo el mundo [2](https://pubmed.ncbi.nlm.nih.gov/31954465) [3](https://pubmed.ncbi.nlm.nih.gov/23361625) [4](https://doi.org/10.1001/jama.2014.2637). 
+
+Además de los enfoques convencionales, el descubrimiento de biomarcadores basados en datos ha ganado impulso en las últimas décadas y promete superar los obstáculos existentes. El objetivo de este enfoque es extraer y explotar datos de salud con enfoques computacionales cuantitativos, como el aprendizaje automático. Una cantidad cada vez mayor de datos, incluidos datos de laboratorio, vitales, genéticos, moleculares, así como datos clínicos e historial de salud, está disponible en forma digital y en alta resolución para individuos en riesgo y para pacientes que sufren de sepsis [5](https://pubmed.ncbi.nlm.nih.gov/27219127).
+
+Para sepsis-3, si se utiliza la ventana estándar de 72 horas para evaluar un aumento en la puntuación SOFA (puntuación de evaluación secuencial de insuficiencia orgánica), es decir, a partir de 48 h antes del tiempo de sospecha de infección hasta 24 h después, y si el inicio ocurre al final de esta ventana, entonces las mediciones que van 72 h en el pasado han influido en esta etiqueta.
+
+
+
+
+# Machine Learning Models for Early Prediction of Sepsis onLarge Healthcare Datasets
+
+La sepsis es un síndrome altamente letal con manifestaciones clínicas heterogéneas que pueden ser difíciles de identificar y tratar. 
+
+Utilizan los datos de MIMIC-IV.
+
+Comparan sus resultados con los sistemas de puntuación de Evaluación Secuencial de Fallos Orgánicos (SOFA) y Quick SOFA (qSOFA) de uso común en el momento del inicio de la sepsis.
+
+La definición más reciente de sepsis define el síndrome como una “disfunción orgánica potencialmente mortal debido a una respuesta desregulada del huésped a la infección” [[1](https://pubmed.ncbi.nlm.nih.gov/26903335/)].
+
+Se han definido diferentes y complejos sistemas de puntuación para la evaluación al lado de la cama, lo que permite la detección temprana del deterioro del paciente [2,19,20].  Actualmente se utilizan varios puntajes, como: Evaluación de fisiología aguda y salud crónica (APACHE II) [21], puntaje de fisiología aguda simplificado (SAPS II) [22], evaluación de falla orgánica secuencial (SOFA) [23] y SOFA rápido (qSOFA ) [2], que han sido validados para evaluar la gravedad de la enfermedad a partir de la combinación ponderada de medidas clínicas y de laboratorio.
