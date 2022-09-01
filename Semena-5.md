@@ -41,3 +41,8 @@ El conjunto de datos involucra a un subconjunto de pacientes MIMIC-III que son d
 ![tableimg](https://i.ibb.co/cTnzDPh/Captura-de-Pantalla-2022-08-31-a-la-s-23-43-49.png)
 
 ** Se utilizan los valores dentro de las 24 horas posteriores al ingreso en la UCI para ajustarse al modelo predictivo **
+
+
+### Análisis de Supervivencia
+
+Como cada regla en el conjunto de reglas descubiertas por RuleFit diferencia dos grupos de población (el grupo de mayor riesgo y el grupo de menor riesgo), podemos usar el análisis de supervivencia de Kaplan-Meier (KM) y la prueba de rango logarítmico [[47](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR47)] para evaluar el poder discriminativo de cada regla para distinguir el grupo de mayor riesgo del grupo de menor riesgo. En el área médica, el análisis de supervivencia de KM se utiliza a menudo para estimar la función de supervivencia de ciertos pacientes y reflejar su fracción de supervivencia a lo largo del tiempo. La prueba de rango logarítmico se utiliza para comparar las distribuciones de supervivencia de dos muestras y probar si la diferencia de las dos muestras es significativa.
