@@ -56,3 +56,35 @@ El paro cardíaco asociado a la sepsis es un problema común con la baja tasa de
 El objetivo fue utilizar el aprendizaje automático para proponer un modelo de predicción de paro cardíaco para pacientes adultos con sepsis. Se requiere predecir la detención varias horas antes de la incidencia con alta eficiencia.
 
 Los datos clínicos de 30 h de cada paciente con sepsis se extrajeron de la base de datos Mimic III.
+
+
+## Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study [[fuente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/)]
+
+Predicción temprana de la supervivencia a diferentes intervalos de tiempo en pacientes con sepsis: un modelo de predicción visualizado con nomograma y estudio de observación.
+
+e registraron las variables demográficas y clínicas de los pacientes diagnosticados de sepsis. Se utilizó un modelo de riesgo proporcional de Cox para analizar los datos de supervivencia y determinar factores de riesgo significativos para desarrollar un modelo de predicción. Este modelo se utilizó para crear un nomograma para predecir la tasa de supervivencia de los pacientes con sepsis hasta los 3 meses.
+
+Las tasas de supervivencia observadas a 28, 60 y 90 días fueron de 71,43%, 52,53% y 46,88%, respectivamente. Los principales factores de riesgo para la predicción de la supervivencia fueron la edad; antecedentes de demencia; Puntuación de la Escala de Coma de Glasgow; y los niveles de lactato, creatinina y plaquetas. 
+
+### Estadísticas
+
+Los datos originales se expresaron como número y porcentaje (n [%]), media ± desviación estándar y mediana (rango intercuartílico) debido a las diferentes formas de datos continuos recopilados. Comparamos las variables demográficas y clínicas de los pacientes con sepsis utilizando la prueba t de Student, la prueba U de Mann-Whitney, la prueba de Chi cuadrado y la prueba exacta de Fisher. Se utilizó un modelo de riesgo proporcional de Cox para determinar los factores de riesgo de mortalidad.
+
+Sobre la base de los factores de riesgo al inicio, se intentó establecer un modelo de predicción parsimoniosa. Con el objetivo de desarrollar una aplicación fácil y rápida del modelo, intentamos limitar el número de factores de riesgo a <7 para establecer el modelo. 
+
+Se utilizó el área de supervivencia bajo la curva de características operativas del receptor (ROC) para determinar la capacidad predictiva de nuestro modelo comparándola con las puntuaciones APACHE II y SOFA al inicio de la sepsis, 24ésimo h, y 48ésimo h utilizando los índices.
+
+Se incorporó al modelo de predicción en un nomograma, y pudimos evaluar fácilmente la supervivencia de los pacientes con sepsis utilizando el nomograma. 
+
+### Análisis del modelo de supervivencia
+
+Los puntajes APACHE II y SOFA mostraron una predicción más favorable en el 48ésimo h que al inicio de la sepsis y 24ésimo h.
+
+ Al inicio de la sepsis, nuestro modelo mostró una capacidad predictiva de la tasa de supervivencia más temprana y más favorable que los indicadores individuales, como las puntuaciones APACHE II y SOFA (48 h), en el ROC, y se caracterizó el poder predictivo y la sensibilidad más favorables.
+
+![rocsup](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/bin/TCMJ-34-55-g002.jpg)
+
+
+Nuestros resultados indicaron que nuestro modelo mostró una previsibilidad más favorable que las puntuaciones APACHE II y SOFA. Las capacidades de predicción superiores de las puntuaciones APACHE II y SOFA se observaron a las 48 h, pero estuvieron cerca de la previsibilidad de nuestro modelo al inicio de la sepsis. Nuestro modelo predijo la supervivencia 48 h antes que las puntuaciones APACHE II y SOFA. Usando nuestro modelo, desarrollamos un nomograma para ayudar a los intensivistas a predecir la tasa de supervivencia a diferentes intervalos de hasta 3 meses.
+
+![nomogrm](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/bin/TCMJ-34-55-g003.jpg)
