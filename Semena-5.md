@@ -46,3 +46,13 @@ El conjunto de datos involucra a un subconjunto de pacientes MIMIC-III que son d
 ### Análisis de Supervivencia
 
 Como cada regla en el conjunto de reglas descubiertas por RuleFit diferencia dos grupos de población (el grupo de mayor riesgo y el grupo de menor riesgo), podemos usar el análisis de supervivencia de Kaplan-Meier (KM) y la prueba de rango logarítmico [[47](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR47)] para evaluar el poder discriminativo de cada regla para distinguir el grupo de mayor riesgo del grupo de menor riesgo. En el área médica, el análisis de supervivencia de KM se utiliza a menudo para estimar la función de supervivencia de ciertos pacientes y reflejar su fracción de supervivencia a lo largo del tiempo. La prueba de rango logarítmico se utiliza para comparar las distribuciones de supervivencia de dos muestras y probar si la diferencia de las dos muestras es significativa.
+
+## An intelligent warning model for early prediction of cardiac arrest in sepsis patients [[fuente](https://www.sciencedirect.com/science/article/abs/pii/S0169260718317401?casa_token=4lxqFhyVbjkAAAAA:NOAEzHBQFu2xkAajax0hxckVi5PbKBH012psqVNzoJcuM3jJPxfFdLrAo1LnqPOUh4LvX4ZzLEM)]
+
+Un modelo de alerta inteligente para la predicción temprana de paro cardíaco en pacientes con sepsis.
+
+El paro cardíaco asociado a la sepsis es un problema común con la baja tasa de supervivencia. 
+
+El objetivo fue utilizar el aprendizaje automático para proponer un modelo de predicción de paro cardíaco para pacientes adultos con sepsis. Se requiere predecir la detención varias horas antes de la incidencia con alta eficiencia.
+
+Los datos clínicos de 30 h de cada paciente con sepsis se extrajeron de la base de datos Mimic III.
