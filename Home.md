@@ -20,3 +20,4 @@ En el articulo sobre la comprensión de la complejidad de la predicción de la m
 
 # Definición de Predicción Temprana
 
+Según el estudio basado en la predicción temprana de supervivencia de pacientes con sepsis de [Shih-Hong Chen](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/), desarrollan sus modelos predictivos con datos de las primeras 24 y 28 horas tal como se utiliza con las puntuaciones APACHE II y SOFA, y obtienen las tasas de supervivencia para los 28, 60 y 90 días.
