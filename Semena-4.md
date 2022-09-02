@@ -90,7 +90,7 @@ Signos Vitales
 
 - La mayoría de los estudios evaluaron el pronóstico en función de las puntuaciones SOFA en las primeras 24 horas después del ingreso en la UCI. [[fuente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646326/)]
 
--Otros estudios sugieren que los mejores resultados se SOFA se obtienen durantes las primeras 48 horas en la UCI. [[fuente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7175770/)] [[fuente 2](https://pubmed.ncbi.nlm.nih.gov/35233357/)]
+- Otros estudios sugieren que los mejores resultados se SOFA se obtienen durantes las primeras 48 horas en la UCI. [[fuente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7175770/)] [[fuente 2](https://pubmed.ncbi.nlm.nih.gov/35233357/)]
 
 # Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV [link](https://pubmed.ncbi.nlm.nih.gov/35324947/)
 
