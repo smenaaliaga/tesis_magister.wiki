@@ -1,6 +1,6 @@
 Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022.
 
-# Definición del problema e Hipótesis :
+# Definición del problema e Hipótesis 
 
 - Predicción temprana de la supervivencia de pacientes con sepsis.
 - ¿Cuándo tiempo de supervivencia se estima para un paciente después del diagnostico inicial de sepsis?
@@ -8,9 +8,9 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 - El objetivo es construir un modelo predictivo de la supervivencia del paciente luego de ser diagnosticado inicialmente con sepsis.
 
 
-# Titulo de investigación :
+# Propuestas para titulo de investigación
 
-- Análisis de supervivencia para la detección temprana de pacientes que sobrepasan la estancia media 
+- Modelos para la predicción temprana de supervivencia en pacientes con sepsis 
 
 # Principales papers
 
