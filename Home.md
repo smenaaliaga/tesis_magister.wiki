@@ -19,6 +19,14 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 - Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV. [Mengdi Luo et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35324947/).
 - Machine Learning for Survival Analysis: A Survey. [Ping Wang et al., 2019](https://dl.acm.org/doi/abs/10.1145/3214306).
 
+# Sepsis
+
+La sepsis es un síndrome letal de anomalías fisiológicas, patológicas y bioquímicas inducidas por una infección, que es una de las principales preocupaciones mundiales de salud pública [1](https://doi.org/10.1001/jama.2016.0287).
+
+La sepsis es una respuesta altamente letal del huésped inmunomediada desregulada a la infección. La sepsis representa una carga significativa para la atención médica en términos de resultados de pacientes y costos financieros, ya que representa más del 50% de las muertes hospitalarias [[1](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR1)] y el costo promedio para las organizaciones pagadoras, por hospitalización relacionada con la sepsis es de $ 18,0[2](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR2)3 cuando está presente al ingreso y $ 51,0[2](https://doi.org/10.1097%2FCCM.0000000000003342)2 cuando se desarrolla en el hospital [2].
+
+La sepsis es una disfunción orgánica potencialmente mortal desencadenada por la respuesta desregulada del huésped a la infección [1](https://doi.org/10.1001/jama.2016.0287). Se asocia con una mortalidad y morbilidad alarmantemente altas, y sobrecarga masivamente los sistemas de atención médica en todo el mundo [2](https://pubmed.ncbi.nlm.nih.gov/31954465) [3](https://pubmed.ncbi.nlm.nih.gov/23361625) [4](https://doi.org/10.1001/jama.2014.2637).
+
 # Datos
 
 En el articulo sobre la comprensión de la complejidad de la predicción de la mortalidad por sepsis de [Ying Wu et al., 2021](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9), incorporan el subconjunto de datos de MIMIC-III al modelo si cumplen los criterios: (i) edad ≥ 16 ; ii) solo tiene un registro de ingreso hospitalario y un registro de ingreso en la UCI; (iii) los código ICD-9 de 99591 (sepsis), 99592 (sepsis grave) o 78552 (shock séptico). Las mediciones utilizados por los autores son:
@@ -145,5 +153,8 @@ Parámetros de Laboratorio
 # Definición de Predicción Temprana de Supervivencia en pacientes con Sepsis
 
 La investigación de [Ying Wu et al., 2021](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9) define, en términos generales, que existente dos enfoques para la predicción de la mortalidad por sepsis, podría clasificarse en: sistemas de puntuación y modelos de predicción basados en aprendizaje automático. Se han desarrollado varios sistemas de puntuación como: APACHE II [[19](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR19)], SAPS II [[20](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR20)], SOFA [[21](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR21)] y MODS [[22](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR22)] son los más utilizados. Para la predicción temprana basado en modelos de Machine Learning, los autores utilizan las mediciones fisiológicas y de laboratorio de las primeras 24 horas posteriores al ingreso del paciente a UCI.
+
+Eevaluación secuencial de la insuficiencia orgánica (SOFA)
+Puntuación fisiológica aguda simplificada II (SAPSII)
 
 Según el estudio basado en la predicción temprana de supervivencia de pacientes con sepsis de [Shih-Hong Chen et al., 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/), desarrollan sus modelos predictivos con datos de las primeras 24 y 28 horas tal como se utiliza con las puntuaciones APACHE II y SOFA, y obtienen las tasas de supervivencia para los 28, 60 y 90 días.
