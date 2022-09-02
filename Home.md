@@ -45,7 +45,7 @@ Mediciones
 
 
 
-# Definición de Predicción Temprana
+# Definición de Predicción Temprana de Supervivencia en pacientes con Sepsis
 
 La investigación de [Ying Wu et al., 2021](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9) define, en términos generales, que existente dos enfoques para la predicción de la mortalidad por sepsis, podría clasificarse en: sistemas de puntuación y modelos de predicción basados en aprendizaje automático. Se han desarrollado varios sistemas de puntuación como: APACHE II [[19](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR19)], SAPS II [[20](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR20)], SOFA [[21](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR21)] y MODS [[22](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR22)] son los más utilizados. Para la predicción temprana basado en modelos de Machine Learning, los autores utilizan las mediciones fisiológicas y de laboratorio de las primeras 24 horas posteriores al ingreso del paciente a UCI.
 
