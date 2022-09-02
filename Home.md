@@ -21,11 +21,15 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 
 # Sepsis
 
-La sepsis es un síndrome letal de anomalías fisiológicas, patológicas y bioquímicas inducidas por una infección, que es una de las principales preocupaciones mundiales de salud pública [1](https://doi.org/10.1001/jama.2016.0287).
+Según las Definiciones del Tercer Consenso Internacional para Sepsis y Shock Séptico (2016) [[1](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR1)]. La sepsis se define como la disfunción orgánica potencialmente mortal causada por una respuesta desregulada del huésped a la infección, de acuerdo con las definiciones de Sepsis-3 , y es una de las principales causas de muerte en las UCI en los EE. UU., y se ha convertido en una de las principales causas de muerte en las Unidades de Cuidados Intensivos (UCI). (Organismo que han participado multiples investigadores parar definir la sepsis, última realizada fue el 2001).
+
+La sepsis es un síndrome letal de anomalías fisiológicas, patológicas y bioquímicas inducidas por una infección, que es una de las principales preocupaciones mundiales de salud pública [1](https://doi.org/10.1001/jama.2016.0287). 
 
 La sepsis es una respuesta altamente letal del huésped inmunomediada desregulada a la infección. La sepsis representa una carga significativa para la atención médica en términos de resultados de pacientes y costos financieros, ya que representa más del 50% de las muertes hospitalarias [[1](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR1)] y el costo promedio para las organizaciones pagadoras, por hospitalización relacionada con la sepsis es de $ 18,0[2](https://link.springer.com/article/10.1007/s10877-022-00804-6#ref-CR2)3 cuando está presente al ingreso y $ 51,0[2](https://doi.org/10.1097%2FCCM.0000000000003342)2 cuando se desarrolla en el hospital [2].
 
 La sepsis es una disfunción orgánica potencialmente mortal desencadenada por la respuesta desregulada del huésped a la infección [1](https://doi.org/10.1001/jama.2016.0287). Se asocia con una mortalidad y morbilidad alarmantemente altas, y sobrecarga masivamente los sistemas de atención médica en todo el mundo [2](https://pubmed.ncbi.nlm.nih.gov/31954465) [3](https://pubmed.ncbi.nlm.nih.gov/23361625) [4](https://doi.org/10.1001/jama.2014.2637).
+
+
 
 # Datos
 
