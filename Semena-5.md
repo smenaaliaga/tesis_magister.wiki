@@ -31,9 +31,10 @@ En general, la capacidad de los sistemas de puntuación general para predecir lo
 
 El conjunto de datos involucra a un subconjunto de pacientes MIMIC-III que son diagnosticados con sepsis, sepsis grave o shock séptico basado en el código ICD-9 [[40](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR40)] sugerido en [[1](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#ref-CR1)]. Los criterios de inclusión de pacientes de nuestra cohorte son: (i) edad ≥ [1](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9#Tab1)6 ; ii) solo tiene un registro de ingreso hospitalario y un registro de ingreso en la UCI; (iii) con el código ICD-9 de 99591 para la sepsis, 99592 para la sepsis grave o 78552 para el shock séptico. Recopilamos manualmente los datos en observaciones de 2021 (pacientes) con 19 predictores, 14 de los cuales son mediciones fisiológicas o resultados de pruebas de laboratorio que se muestran en la Tabla 1.
 
-![image](https://user-images.githubusercontent.com/23635399/188038748-3f9341c1-161c-47f1-94e9-d9bd48b19bc5.png)
+![image](https://user-images.githubusercontent.com/23635399/188039454-39e86aea-6e0d-44a0-aa26-af108b989069.png)
 
-** Se utilizan los valores dentro de las 24 horas posteriores al ingreso en la UCI para ajustar el modelo predictivo **
+
+**Se utilizan los valores dentro de las 24 horas posteriores al ingreso en la UCI para ajustar el modelo predictivo**
 
 ### Análisis de Supervivencia
 
