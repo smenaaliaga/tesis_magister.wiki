@@ -14,7 +14,8 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 
 # Principales papers
 
-- Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study. Shih-Hong Chen et al., 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/).
+- Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study. [Shih-Hong Chen et al., 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/).
+- Prediction of prognosis in elderly patients with sepsis based on machine learning (random survival forest). [Luming Zhang et al., 2022](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z).
 
 
 # Datos
