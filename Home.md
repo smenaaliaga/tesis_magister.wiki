@@ -105,8 +105,41 @@ Signos Vitales
 - Temperatura media
 - SpO media
 
-El estudio realizado por [Mengdi Luo et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35324947/) para determinar la relación entre los hematocritos y la mortalidad por sepsis en base a análisis de supervivencia, utiliza los datos de MIMIC-IV de pacientes diagnosticados con sepsis, mayores de 18 años ingresados en UCI y que tenían el índice exacto de hematocritos dentro de las 24 horas posterior al ingreso a UCI.
+El estudio realizado por [Mengdi Luo et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35324947/) para determinar la relación entre los hematocritos y la mortalidad por sepsis en base a análisis de supervivencia, utiliza los datos de MIMIC-IV de pacientes diagnosticados con sepsis, mayores de 18 años ingresados en UCI y que tenían el índice exacto de hematocritos dentro de las 24 horas posterior al ingreso a UCI. Las variables seleccionadas son:
 
+Información básica
+- Edad
+- Genero
+- MICU
+- MICU/SICU
+- SICU
+- Ventilación Mecánica
+
+Comorbilidades
+- Hiptertensión (%)
+- COPD (%)
+- Diabetes (%)
+- Fallas respiratorias (%)
+- CHF (%)
+
+Signos Vitales 
+- SBP (mmHg)
+- DBP (mmHg)
+- Frecuencia Cardíaca (bmp)
+- MAP (mmHg)
+
+Parámetros de Laboratorio
+- Albúmina (g/dl)
+- Células Blancas (109/L)
+- Hematocritos (%)
+- Plaquetas (109/L)
+- Bilirubina (mg/dL)
+- Hemoglobinas (g/dL)
+- RDW (%)
+- Scr (mg/dl)
+- Lactato (mmol/L)
+- Sodio (mEq/L)
+- Potasio (mEq/L)
 
 # Definición de Predicción Temprana de Supervivencia en pacientes con Sepsis
 
