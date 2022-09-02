@@ -16,7 +16,7 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 
 - Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study. [Shih-Hong Chen et al., 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/).
 - Prediction of prognosis in elderly patients with sepsis based on machine learning (random survival forest). [Luming Zhang et al., 2022](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z).
-
+- Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV. [Mengdi Luo et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35324947/).
 
 # Datos
 
@@ -104,6 +104,8 @@ Signos Vitales
 - Frecuencia respiratoria media
 - Temperatura media
 - SpO media
+
+El estudio realizado por [Mengdi Luo et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35324947/) para determinar la relación entre los hematocritos y la mortalidad por sepsis en base a análisis de supervivencia, utiliza los datos de MIMIC-IV de pacientes diagnosticados con sepsis, mayores de 18 años ingresados en UCI y que tenían el índice exacto de hematocritos dentro de las 24 horas posterior al ingreso a UCI.
 
 
 # Definición de Predicción Temprana de Supervivencia en pacientes con Sepsis
