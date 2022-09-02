@@ -22,6 +22,7 @@ Demografía
 - Edad
 - Genero
 - Etnia 
+
 Mediciones
 - Escala de Coma de Glasgow
 - Temperatura
