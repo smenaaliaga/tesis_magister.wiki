@@ -43,6 +43,67 @@ Mediciones
 - Bilirrubina
 - Plaquetas 
 
+La investigación de [Luming Zhang et al., 2022](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z), se basa en construir un modelo de bosque de supervivencia aleatoria (RSF) para la predicción de mortalidad de pacientes ancianos con sepsis en UCI utilizando la base MIMIC-IV. El criterio de selección son pacientes de más de 65 años diagnosticados con sepsis, y se excluyen aquellos pacientes que fallecieron antes de las 24 horas de ingresar a UCI. Las variables seleccionadas son:
+
+Información General
+- Etnia
+- Sexo
+- Edad
+- Peso
+- Uso de ventilador
+- Uso de vasopresores
+- Uso de terapia de reemplazo renal continuo (CRRT)
+- Primera unidad de atención (unidad)
+
+La gravedad de la enfermedad se evaluó mediante SOFA, SAPS II y APS III. 
+
+Se utilizó el índice de comorbilidad de Charlson. 
+
+Primeros resultados de laboratorio
+- Glóbulos Blancos (WBC)
+- Glóbulos rojos (RBC)
+- Hemoglobina
+- Hematocrito
+- Ancho de distribución de glóbulos rojos (RDW)
+- Hemoglobina corpuscular media (MCH)
+- Concentración media de hemoglobina corpuscular (MCHC)
+- Volumen corpuscular medio (MCV)
+- Recuento de plaquetas (PLT)
+- Tiempo de protrombina (PT)
+- Tiempo parcial de tromboplastina (PTT)
+- INR PT
+- Lactato
+- CO2 total
+- pH
+- PaO2
+- Alanina aminotransferasa (ALT)
+- Aspartato aminotransferasa (AST)
+- Albúmina
+- Fosfatasa alcalina (AP)
+- Bilirrubina total
+- Nitrógeno ureico
+- Creatinina
+- Glucosa
+- Brecha aniónica (AG)
+- Exceso de base
+- Calcio total
+- Cloruro
+- Magnesio
+- Micarbonato
+- Fosfato
+- Fotasio
+- Sodio
+- Gravedad específica
+- Producción de orina
+
+Signos Vitales
+- Frecuencia cardíaca media
+- Presión arterial sistólica media
+- Presión arterial diastólica media
+- Presión arterial media
+- Frecuencia respiratoria media
+- Temperatura media
+- SpO media
 
 
 # Definición de Predicción Temprana de Supervivencia en pacientes con Sepsis
