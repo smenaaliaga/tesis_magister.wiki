@@ -17,6 +17,7 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 - Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study. [Shih-Hong Chen et al., 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/).
 - Prediction of prognosis in elderly patients with sepsis based on machine learning (random survival forest). [Luming Zhang et al., 2022](https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00582-z).
 - Association between hematocrit and the 30-day mortality of patients with sepsis: A retrospective analysis based on the large-scale clinical database MIMIC-IV. [Mengdi Luo et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35324947/).
+- Machine Learning for Survival Analysis: A Survey. [Ping Wang et al., 2019](https://dl.acm.org/doi/abs/10.1145/3214306).
 
 # Datos
 
