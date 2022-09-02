@@ -14,6 +14,9 @@ Bitácora para desarrollo de tesis del magister en Estadística, 2 semestre 2022
 
 # Principales papers
 
+- Early prediction of survival at different time intervals in sepsis patients: A visualized prediction model with nomogram and observation study. Shih-Hong Chen et al., 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830554/).
+
+
 # Datos
 
 En el articulo sobre la comprensión de la complejidad de la predicción de la mortalidad por sepsis de [Ying Wu et al., 2021](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01690-9), incorporan el subconjunto de datos de MIMIC-III al modelo si cumplen los criterios: (i) edad ≥ 16 ; ii) solo tiene un registro de ingreso hospitalario y un registro de ingreso en la UCI; (iii) los código ICD-9 de 99591 (sepsis), 99592 (sepsis grave) o 78552 (shock séptico). Las mediciones utilizados por los autores son:
