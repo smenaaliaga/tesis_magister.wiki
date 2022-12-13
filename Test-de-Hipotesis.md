@@ -23,7 +23,6 @@ Una forma de evaluar la validez de esta hipótesis es considerar el alcance de l
 Por tanto, podemos considerar $d_{1j}$ como una variable aleatoria, que puede tomar cualquier valor en el rango de 0 al mínimo de $d_j$ y $n_{1j}$.La variable aleatoria $d_{1j}$ se distribuye como Hipergeométrica, según la cual la probabilidad de que la variable aleatoria asociada al número de muertes en el primer grupo es : 
 
 $$
-\begin{aligned} 
 \begin{table}[]
 \begin{tabular}{@{}cccc@{}}
 \toprule
@@ -33,5 +32,4 @@ II    & $d_{2j}$                                                                
 Total & $d_{j}$                                                                      & $n_{j} - d_{j}$                                                                       & $n_{j}$                                                                                  \\ \bottomrule
 \end{tabular}
 \end{table}
-\end{aligned}
 $$
