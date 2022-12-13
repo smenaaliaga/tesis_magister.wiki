@@ -13,3 +13,5 @@ Para la construcción del log-rank test, debemos separar la data de supervivenci
 Supongamos que $r$ son los distintos tiempos de muertes, denotado como $t_{(1)} < t_{(2)} < ... < t_{(r)}$.
 
 Denotamos el número de muertes del grupo I como $d_{1j}$ y $d_{2j}$ para grupo II. 
+
+Denotamos el número de individuos en riesgo de morir como $n_{ij}$ del grupo I justo al instante de tiempo $t_j$.
