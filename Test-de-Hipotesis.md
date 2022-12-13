@@ -14,4 +14,4 @@ Supongamos que $r$ son los distintos tiempos de muertes, denotado como $t_{(1)} 
 
 Denotamos el número de muertes del grupo I como $d_{1j}$ y $d_{2j}$ para grupo II. 
 
-Denotamos el número de individuos en riesgo de morir como $n_{ij}$ del grupo I justo al instante de tiempo $t_j$.
+Denotamos el número de individuos en riesgo de morir como $n_{1j}$ del grupo I justo al instante de tiempo $t_j$ y $n_{2j}$ para el grupo II.
