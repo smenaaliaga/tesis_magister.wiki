@@ -1,0 +1,7 @@
+La prueba de hipótesis es un procedimiento que nos permite evaluar hasta qué punto un conjunto de datos observados son consistentes con una hipótesis particular, conocida como hipótesis de trabajo o nula. La hipótesis nula es la que deseamos probar.
+
+El siguiente paso es formular un estadístico, medida que se extiende de la data observad a partir de la hipótesis nula. En general, los estadísticos se construyen de tal manera que, a medida que el valor del estadístico es más grande más nos alejamos de la hipótesis nula. Por lo tanto, si la hipótesis nula es que no hay diferencia entre dos grupos, los valores relativamente grandes del estadístico de prueba se interpretarán como evidencia en contra de esta hipótesis nula.
+
+Una vez se ha obtenido el valor del estadístico, podemos calcular la probabilidad de obtener un valor extremo o más extremo de los datos observado, cuando la hipótesis nula es verdadera. Esta cantidad resume la fuerza de la evidencia en los datos de la muestra contra la hipótesis nula, y se conoce como valor de probabilidad o valor P para abreviar.
+
+Si el p-valor es grande podremos concluir que es bastante probable que los datos observados se hubieran obtenido cuando la hipótesis nula era cierta, y no hay evidencia para rechazar la hipótesis nula. Por otro lado, si el p-valor es pequeño, esto podría ser evidencia para rechazar la hipótesis nula, mientras más pequeño es el p-valor, más fuerte es la evidencia.
