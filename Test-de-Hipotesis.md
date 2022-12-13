@@ -30,4 +30,4 @@ La información sobre el alcance de estas diferencias se puede combinar en cada 
 
 Por tanto, podemos considerar $d_{1j}$ como una variable aleatoria, que puede tomar cualquier valor en el rango de 0 al mínimo de $d_j$ y $n_{1j}$. La variable aleatoria $d_{1j}$ se distribuye como Hipergeométrica, según la cual la probabilidad de que la variable aleatoria asociada al número de muertes en el primer grupo es : 
 
-$ d_{1j} \sim HG( n_{j} ; d_{j} ; n_{1j} ) $
+$d_{1j} \sim HG( n_{j} ; d_{j} ; n_{1j} )$
