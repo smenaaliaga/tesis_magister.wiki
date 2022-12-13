@@ -55,3 +55,9 @@ Debido que los tiempos de muertes son independientes unos entre otros, se puede 
 $$
 v_{1j} = \frac{ n_{1j} n_{2j} d_j (n_j - d_j) }{ n_j^2 (n_j - 1) }
 $$
+
+Por lo tanto, la varianza de $U_L$ es:
+
+$$
+var(U_L) = \sum_{j=1}^r v_{1j} = V_L
+$$
