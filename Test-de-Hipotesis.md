@@ -35,3 +35,14 @@ $d_{1j} \sim HG( n_{j} ; d_{j} ; n_{1j} )$
 La media de la v.a. distribuida hipergeométrica es dada por: 
 
 $e_{ij} = n_{1j} d_j / n_j$
+
+$e_{ij}$ es el número esperado de individuos que mueren al tiempo $t_j$ en grupo I.
+
+Este valor es intuitivamente atractivo, debido que bajo la hipótesis nula que la probabilidad del número de muertes en el instate $t_j$ no depende del grupo, la probabilidad de muerte al instante $t_j$ es $d_j / n_j$. Multiplicando por $n_1j$ obtenemos la $e_{1j}.
+
+El siguiente paso es obtener una medida de la desviación de los valores observados y sus valores esperados. Esta medida esta dada por la suma de las diferencias de dichos valores para cada instante de tiempo $t_j$. El estadístico resultante es:
+
+$$
+U_L = \sum_{j=1}^r (d_{1j} - e_{1j})
+$$
+
