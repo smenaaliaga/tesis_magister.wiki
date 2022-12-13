@@ -15,3 +15,9 @@ Supongamos que $r$ son los distintos tiempos de muertes, denotado como $t_{(1)} 
 Denotamos el número de muertes del grupo I como $d_{1j}$ y $d_{2j}$ para grupo II. 
 
 Denotamos el número de individuos en riesgo de morir como $n_{1j}$ del grupo I justo al instante de tiempo $t_j$ y $n_{2j}$ para el grupo II.
+
+Consideremos que la hipótesis nula de que no hay diferencia en la experiencia de supervivencia de los individuos en los dos grupos.
+
+Una forma de evaluar la validez de esta hipótesis es considerar el alcance de la diferencia entre el número observado de individuos en los dos grupos que mueren en cada uno de los tiempos de muerte y los números esperados bajo la hipótesis nula. La información sobre el alcance de estas diferencias se puede combinar en cada uno de los tiempos de muerte.
+
+Por tanto, podemos considerar $d_{1j}$ como una variable aleatoria, que puede tomar cualquier valor en el rango de 0 al mínimo de $d_j$ y $n_{1j}$.La variable aleatoria $d_{1j}$ se distribuye como Hipergeométrica, según la cual la probabilidad de que la variable aleatoria asociada al número de muertes en el primer grupo es : 
