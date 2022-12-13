@@ -5,3 +5,9 @@ El siguiente paso es formular un estadístico, medida que se extiende de la data
 Una vez se ha obtenido el valor del estadístico, podemos calcular la probabilidad de obtener un valor extremo o más extremo de los datos observado, cuando la hipótesis nula es verdadera. Esta cantidad resume la fuerza de la evidencia en los datos de la muestra contra la hipótesis nula, y se conoce como valor de probabilidad o valor P para abreviar.
 
 Si el p-valor es grande podremos concluir que es bastante probable que los datos observados se hubieran obtenido cuando la hipótesis nula era cierta, y no hay evidencia para rechazar la hipótesis nula. Por otro lado, si el p-valor es pequeño, esto podría ser evidencia para rechazar la hipótesis nula, mientras más pequeño es el p-valor, más fuerte es la evidencia.
+
+# Log-rank test
+
+Para la construcción del log-rank test, debemos separar la data de supervivencia en dos grupos, grupo I y II.
+
+Supongamos que $\rho$
