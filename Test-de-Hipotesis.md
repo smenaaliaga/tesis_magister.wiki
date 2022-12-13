@@ -10,4 +10,6 @@ Si el p-valor es grande podremos concluir que es bastante probable que los datos
 
 Para la construcción del log-rank test, debemos separar la data de supervivencia en dos grupos, grupo I y II.
 
-Supongamos que $r$ son los distintos tiempos de muertes, denotado como $t_{(1)} < t_{(2)} < ... < t_{(r)}$
+Supongamos que $r$ son los distintos tiempos de muertes, denotado como $t_{(1)} < t_{(2)} < ... < t_{(r)}$.
+
+Denotamos el número de muertes del grupo I como $d_{1j}$ y $d_{2j}$ para grupo II. 
