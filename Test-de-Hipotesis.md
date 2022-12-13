@@ -22,14 +22,21 @@ Una forma de evaluar la validez de esta hipótesis es considerar el alcance de l
 
 Por tanto, podemos considerar $d_{1j}$ como una variable aleatoria, que puede tomar cualquier valor en el rango de 0 al mínimo de $d_j$ y $n_{1j}$.La variable aleatoria $d_{1j}$ se distribuye como Hipergeométrica, según la cual la probabilidad de que la variable aleatoria asociada al número de muertes en el primer grupo es : 
 
-$$
-\begin{table}[]
-\begin{tabular}{@{}cccc@{}}
-\toprule
-Grupo & \begin{tabular}[c]{@{}c@{}}Número de muertes \\ al tiempo $t_j$\end{tabular} & \begin{tabular}[c]{@{}c@{}}Número de supervivientes\\ posterior al $t_j$\end{tabular} & \begin{tabular}[c]{@{}c@{}}Número de individuos\\ en riesgo al tiempo $t_j$\end{tabular} \\ \midrule
-I     & $d_{1j}$                                                                     & $n_{1j} - d_{1j}$                                                                     & $n_{1j}$                                                                                 \\
-II    & $d_{2j}$                                                                     & $n_{2j} - d_{2j}$                                                                     & $n_{2j}$                                                                                 \\ \midrule
-Total & $d_{j}$                                                                      & $n_{j} - d_{j}$                                                                       & $n_{j}$                                                                                  \\ \bottomrule
-\end{tabular}
-\end{table}
-$$
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}
+</style>
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-c3ow">Grupo</th>
+    <th class="tg-c3ow">Número de muertes <br>al tiempo $t_j$</th>
+    <th class="tg-c3ow">Número de supervivientes<br>posterior al $t_j$</th>
+    <th class="tg-c3ow">Número de individuos<br>en riesgo al tiempo $t_j$</th>
+  </tr>
+</thead>
+<tbody>
