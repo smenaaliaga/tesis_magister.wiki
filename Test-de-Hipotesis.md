@@ -61,3 +61,5 @@ Por lo tanto, la varianza de $U_L$ es:
 $$
 var(U_L) = \sum_{j=1}^r v_{1j} = V_L
 $$
+
+Se puede demostrar que $U_L$ se aproxima a una distribución normal, cuando el número de tiempos $t_j% es grande. Entonces, $U_L / \sqrt{V_L}$
