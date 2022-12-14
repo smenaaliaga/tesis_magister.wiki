@@ -75,3 +75,5 @@ El cuadrado de una distribución normal estándar es una chi-cuadrado con un gra
 $$
 U_L^2 / V_L \sim \chi_1^2
 $$
+
+El estadístico $W_L = U^2_L / V_L$
