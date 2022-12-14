@@ -73,5 +73,5 @@ $$
 El cuadrado de una distribución normal estándar es una chi-cuadrado con un grado de libertad.
 
 $$
-U_L^2 / V_L \sim X_1^2
+U_L^2 / V_L \sim \chi_1^2
 $$
