@@ -76,4 +76,4 @@ $$
 U_L^2 / V_L \sim \chi_1^2
 $$
 
-El estadístico $W_L = U^2_L / V_L$
+El estadístico $W_L = U^2_L / V_L$ resume la medida en que los tiempos de supervivencia observados en los dos grupos de datos se desvían de los esperados bajo la hipótesis nula de que no hay diferencias entre los grupos. Cuanto mayor sea el valor de esta estadística, mayor será la evidencia en contra de la hipótesis nula.
