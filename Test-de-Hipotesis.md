@@ -64,4 +64,14 @@ $$
 
 Se puede demostrar que $U_L$ se aproxima a una distribución normal, cuando el número de tiempos $t_j% es grande. 
 
-Entonces, $U_L / \sqrt{V_L}$
+Entonces, $U_L / \sqrt{V_L}$ se distribuye normal con media cero y media uno.
+
+$$
+U_L / \sqrt{V_L} \sim N(0;1)
+$$
+
+El cuadrado de una distribución normal estándar es una chi-cuadrado con un grado de libertad.
+
+$$
+U_L^2 / V_L \sim X_1^2
+$$
